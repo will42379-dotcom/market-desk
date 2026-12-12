@@ -1,0 +1,109 @@
+{
+ "synced": "2026-12-12T10:51:14Z",
+ "pages": {
+  "morning": {
+   "slug": "20a43dde-3c6f-44e9-bcfe-756df97b202d",
+   "version": "1797071757-51b3",
+   "updated_at": "2026-12-12T10:35:57Z",
+   "files": [
+    "data/2026-12-06.json",
+    "data/2026-12-07.json",
+    "data/2026-12-08.json",
+    "data/2026-12-09.json",
+    "data/2026-12-10.json",
+    "data/2026-12-11.json",
+    "data/2026-12-12.json",
+    "data/index.json",
+    "data/tp_moves.json",
+    "index.html"
+   ]
+  },
+  "scan": {
+   "slug": "8974b48a-f63f-40b8-9fa4-22cc2b7f6889",
+   "version": "1796956022-4c3b",
+   "updated_at": "2026-12-11T02:27:02Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "disclosure": {
+   "slug": "b79dbee5-c484-4adc-ac3d-2b4bad0f0cb6",
+   "version": "1796985382-67c2",
+   "updated_at": "2026-12-11T10:36:22Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "ecos": {
+   "slug": "6c276122-634a-4480-90d0-5993d075a78c",
+   "version": "1796956698-48c5",
+   "updated_at": "2026-12-11T02:38:18Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "research": {
+   "slug": "6c71dfc2-2cc4-4740-b991-6404a919acea",
+   "version": "1796984684-27f4",
+   "updated_at": "2026-12-11T10:24:44Z",
+   "files": [
+    "data/batches/2026-11-20.json",
+    "data/batches/2026-11-23.json",
+    "data/batches/2026-11-24.json",
+    "data/batches/2026-11-25.json",
+    "data/batches/2026-11-26.json",
+    "data/batches/2026-11-27.json",
+    "data/batches/2026-11-30.json",
+    "data/batches/2026-12-01.json",
+    "data/batches/2026-12-02.json",
+    "data/batches/2026-12-03.json",
+    "data/batches/2026-12-04.json",
+    "data/batches/2026-12-07.json",
+    "data/batches/2026-12-08.json",
+    "data/batches/2026-12-09.json",
+    "data/batches/2026-12-10.json",
+    "data/batches/2026-12-11.json",
+    "data/index.json",
+    "data/tp-history.json",
+    "data/watch.json",
+    "data/weekly/2026-11-16.json",
+    "data/weekly/2026-11-23.json",
+    "data/weekly/2026-11-30.json",
+    "data/weekly/2026-12-07.json",
+    "index.html"
+   ]
+  },
+  "ipo": {
+   "slug": "391d0408-a3b0-4b32-a1a0-af66dd5bd358",
+   "version": "1796984410-0938",
+   "updated_at": "2026-12-11T10:20:10Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "dcm": {
+   "slug": "cefe9224-cbcc-42d0-8bcf-95a98d107da4",
+   "version": "1796978700-d2fa",
+   "updated_at": "2026-12-11T08:45:00Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "rv": {
+   "slug": "fed67f2f-0ad0-4ba7-833a-489efb3d5180",
+   "version": "1796959085-4cb9",
+   "updated_at": "2026-12-11T03:18:05Z",
+   "files": [
+    "index.html"
+   ]
+  },
+  "etf": {
+   "slug": "6YcHhkf5dSWvbZKZKoH2PM",
+   "version": "1796951900-9990",
+   "updated_at": "2026-12-11T01:18:20Z",
+   "files": [
+    "index.html"
+   ]
+  }
+ }
+}
