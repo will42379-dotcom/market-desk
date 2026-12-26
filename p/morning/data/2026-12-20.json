@@ -1,0 +1,1206 @@
+{
+ "date": "2026-12-20",
+ "label": "12월 20일 (일)",
+ "generated": "2026-12-21 03:12",
+ "gen_g": "2026-12-20 06:44",
+ "gen_kr": "2026-12-18 16:39",
+ "gen_intra": "2026-12-21 03:12",
+ "lead": "뉴욕증시는 18일 사흘째 올라 주간 S&P500 3.33%·나스닥 5.51% 상승했고 유럽 STOXX600은 1.13% 올랐다. 주말 이란은 호르무즈 유조선 폭발을 추가로 주장했고, 원/달러는 19일 야간 1,343.5원에 마쳤다.",
+ "kr_lead": "코스피는 외국인 매도에 0.06% 내린 5,150.48로 사흘 만에 하락했고, 코스닥은 0.47% 오른 746.92, 원/달러는 6.7원 내린 1,338.1원에 마쳤다.",
+ "us_session": "12/18(금) 마감",
+ "eu_session": "12/18(금) 마감",
+ "kr_session": "12/18(금) 마감",
+ "market": [
+  {
+   "name": "S&P 500",
+   "v": 7301.33,
+   "d": 2,
+   "chg": 1.46,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "나스닥",
+   "v": 24888.18,
+   "d": 2,
+   "chg": 1.92,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "다우",
+   "v": 49574.63,
+   "d": 2,
+   "chg": 1.23,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "STOXX 600",
+   "v": 643.73,
+   "d": 2,
+   "chg": 1.13,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "뉴스핌"
+  },
+  {
+   "name": "유로스톡스50",
+   "v": 6120.59,
+   "d": 2,
+   "chg": 1.15,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "독일 DAX",
+   "v": 25464.88,
+   "d": 2,
+   "chg": 1.15,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "뉴스핌"
+  },
+  {
+   "name": "영국 FTSE 100",
+   "v": 10684.84,
+   "d": 2,
+   "chg": 0.84,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "코스피",
+   "v": 5150.48,
+   "d": 2,
+   "chg": -0.06,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "아시아경제"
+  },
+  {
+   "name": "코스닥",
+   "v": 746.92,
+   "d": 2,
+   "chg": 0.47,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "아시아경제"
+  },
+  {
+   "name": "VIX",
+   "v": 17.39,
+   "d": 2,
+   "chg": -14.67,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "미 국채 2년",
+   "v": 4.81,
+   "d": 2,
+   "unit": "%",
+   "chg": 0,
+   "cu": "bp",
+   "t": "12/18",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "미 국채 10년",
+   "v": 4.98,
+   "d": 2,
+   "unit": "%",
+   "chg": -1,
+   "cu": "bp",
+   "t": "12/18",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "미 국채 30년",
+   "v": 5.37,
+   "d": 2,
+   "unit": "%",
+   "chg": -1,
+   "cu": "bp",
+   "t": "12/18",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "원/달러",
+   "v": 1343.5,
+   "d": 1,
+   "unit": "원",
+   "chg": 5.4,
+   "cu": "원",
+   "sub": "주간 1338.1",
+   "t": "12/19 02:00 야간",
+   "src": "이데일리"
+  },
+  {
+   "name": "금 ($/oz)",
+   "v": 3677.9,
+   "d": 1,
+   "chg": -1.52,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  },
+  {
+   "name": "브렌트유 ($/bbl)",
+   "v": 90.02,
+   "d": 2,
+   "chg": 0.4,
+   "cu": "%",
+   "t": "12/18 마감",
+   "src": "FMP"
+  }
+ ],
+ "stocks": [
+  {
+   "sym": "NVDA",
+   "name": "엔비디아",
+   "v": 141.22,
+   "chg": 2.5,
+   "note": ""
+  },
+  {
+   "sym": "MSFT",
+   "name": "마이크로소프트",
+   "v": 452.15,
+   "chg": 2.95,
+   "note": ""
+  },
+  {
+   "sym": "AAPL",
+   "name": "애플",
+   "v": 337.76,
+   "chg": 2.75,
+   "note": ""
+  },
+  {
+   "sym": "GOOGL",
+   "name": "알파벳",
+   "v": 282.49,
+   "chg": 0.92,
+   "note": ""
+  },
+  {
+   "sym": "AMZN",
+   "name": "아마존",
+   "v": 264.38,
+   "chg": 1.91,
+   "note": ""
+  },
+  {
+   "sym": "META",
+   "name": "메타",
+   "v": 712.46,
+   "chg": 1.23,
+   "note": ""
+  },
+  {
+   "sym": "TSLA",
+   "name": "테슬라",
+   "v": 393.33,
+   "chg": 4.6,
+   "note": ""
+  },
+  {
+   "sym": "AMD",
+   "name": "AMD",
+   "v": 512.84,
+   "chg": 1.12,
+   "note": ""
+  }
+ ],
+ "us": [
+  {
+   "cat": "증시",
+   "time": "12/19 06:50",
+   "title": "뉴욕증시 사흘째 올라 나스닥 1.92%↑…주간 S&P500 3.33%·나스닥 5.51% 상승",
+   "body": "18일(현지) S&P500은 1.46% 오른 7,301.33, 나스닥은 1.92% 오른 24,888.18, 다우는 1.23% 오른 49,574.63에 마감했다. 한 주 동안 S&P500은 3.33%, 나스닥 5.51%, 다우 1.19% 올랐고, S&P500은 화요일 종가보다 5.92% 높아졌다. 오닌베스트는 이번 사흘 상승이 2025년 4월 이후 가장 컸고 나스닥이 조정 구간을 벗어났다고 전했다.",
+   "links": [
+    {
+     "s": "The Company Chronicle",
+     "u": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    },
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261219000025"
+    },
+    {
+     "s": "OnInvest",
+     "u": "https://en.oninvest.com/article/u-s-stocks-posted-their-best-three-day-gain-since-april-2025"
+    }
+   ]
+  },
+  {
+   "cat": "반도체",
+   "time": "12/19 06:25",
+   "title": "마이크론 6.22% 급락…앤트로픽은 사상 최고가로 시총 2조달러 넘어",
+   "body": "마이크론은 매출이 전년보다 360% 늘었지만 2분기 매출 가이던스 680억달러가 일부 기대(700억달러 이상)에 못 미쳐 6.22% 내린 806.37달러에 마쳤고, 자사주 매입 한도를 360억달러 늘렸다. 앤트로픽은 155.07달러로 사상 최고가에 마감해 시가총액이 2조달러를 넘으며 미국 상장사 7위에 올랐다. 스톡스투데이에 따르면 앤트로픽은 이날 13% 올랐고 현지 21일 나스닥100에 편입된다.",
+   "links": [
+    {
+     "s": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+    },
+    {
+     "s": "Stocks Today",
+     "u": "https://stockstoday.com/anthropics-index-debut-looms-as-the-fed-tempers-the-rally/"
+    }
+   ]
+  },
+  {
+   "cat": "업종",
+   "time": "12/19 06:16",
+   "title": "사이버보안주가 상승 주도…크라우드스트라이크·지스케일러 5.8%↑",
+   "body": "18일 크라우드스트라이크와 지스케일러가 5.8%, 팔로알토네트웍스가 4.6% 올라 사이버보안주가 상승을 이끌었고 샌디스크는 4.4% 내렸다. 다든 레스토랑은 2분기 매출이 6.0% 늘어난 32억9,000만달러를 기록해 주가가 6.0% 올랐다. 이날은 사상 최대인 7조6,000억달러 규모 옵션 만기가 겹쳤다(씨티그룹).",
+   "links": [
+    {
+     "s": "OnInvest",
+     "u": "https://en.oninvest.com/article/u-s-stocks-posted-their-best-three-day-gain-since-april-2025"
+    },
+    {
+     "s": "The Company Chronicle",
+     "u": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+    }
+   ]
+  },
+  {
+   "cat": "연준",
+   "time": "12/19 23:55",
+   "title": "윌리엄스, AI발 수요 물가에 금리 조금 더 높여야…워시 의장은 점도표 재검토",
+   "body": "존 윌리엄스 뉴욕 연은 총재는 인플레이션이 갈수록 AI 투자 같은 수요 쪽에서 커진다며 금리가 조금 더 높아야 한다고 했고, 3.75% 물가는 너무 높다고 밝혔다. 기사에 따르면 월러 이사는 12월에 0.5%p 인상을 원했고 보우먼 이사는 앞선 인상의 효과를 지켜보자는 쪽이며, 케빈 워시 의장은 점도표를 재검토하고 있다. 다음 공식 경제전망은 2027년 3월에 나온다.",
+   "links": [
+    {
+     "s": "Stocks Today",
+     "u": "https://stockstoday.com/anthropics-index-debut-looms-as-the-fed-tempers-the-rally/"
+    }
+   ]
+  },
+  {
+   "cat": "지표",
+   "time": "12/19 13:18",
+   "title": "미시간대 12월 소비심리 56.4로 예상 상회…1년 기대인플레 3.5%로 낮아져",
+   "body": "미시간대 12월 소비자심리지수 확정치는 56.4로 전월(51.5)과 예상(55.7)을 웃돌았고, 1년 기대인플레이션은 3.5%(전월 3.7%), 5년은 3.2%(전월 3.3%)로 내려갔다. 11월 콘퍼런스보드 경기선행지수는 전월 대비 0.5% 떨어져 예상(-0.1%)보다 부진했고, 3분기 경상수지 적자는 3,614억달러로 예상(3,200억달러)보다 컸다. 금요일 미 10년물 금리는 1bp 내린 4.977%, 달러인덱스는 0.37% 오른 106.441이었다.",
+   "links": [
+    {
+     "s": "The Rio Times",
+     "u": "https://www.riotimesonline.com/global-economy-briefing-december-19-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "원자재",
+   "time": "12/19 19:11",
+   "title": "브렌트유 주간 6.19%↑ 90.02달러…천연가스 10.07%↓·금 1.76%↓",
+   "body": "18일 정산가 기준 브렌트유 2월물은 배럴당 90.02달러로 한 주 동안 6.19%, WTI 1월물은 81.25달러로 5.25% 올랐다. 천연가스 1월물은 10.07% 내려 17개 주요 원자재 중 낙폭이 가장 컸고, 금 2월물은 1.76% 내린 온스당 3,677.90달러, 은 3월물은 1.24% 내렸다. 코코아는 7.96% 올라 상승 폭이 가장 컸다.",
+   "links": [
+    {
+     "s": "The Edge(쿠웨이트)",
+     "u": "https://edgeconsultancykw.com/weekly-commodities-summary-19-december-2026/"
+    }
+   ]
+  },
+  {
+   "cat": "지정학",
+   "time": "12/19",
+   "title": "이란, 호르무즈 유조선 공격 확대…해협 통항 전쟁 전보다 약 80% 줄어",
+   "body": "알자지라에 따르면 이란 군 인사들은 12월 초 이후 유조선 약 30척이 폭발·화재를 겪었다고 했고, 혁명수비대는 토요일 두 척이 기뢰에 부딪혀 폭발했다고 주장했다(매체는 확인 못 함). 영국 해사무역기구(UKMTO)가 확인한 16일까지 7일간 통항은 174척으로 전쟁 전보다 약 80% 적었다. 오만만 선박 간 원유 환적은 12월 초 하루 약 600만배럴에서 공격 뒤 약 200만배럴 줄었다.",
+   "links": [
+    {
+     "s": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+    },
+    {
+     "s": "The Irish Times",
+     "u": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+    }
+   ]
+  },
+  {
+   "cat": "주간 전망",
+   "time": "12/19 13:07",
+   "title": "성탄절 단축 주간…23일 PCE 물가가 산타랠리 가늠자",
+   "body": "로이터 조사에서 11월 근원 PCE 물가는 전년 대비 3.3% 오를 것으로 예상됐고, 이번 주에는 소비자신뢰지수와 3분기 GDP 수정치도 나온다. S&P500은 올해 6.7% 올랐지만 10월 6일 최고치보다 6% 넘게 낮고, 12월에도 내리면 4개월 연속 월간 하락으로 1941년 이후 처음 그렇게 한 해를 마친다. 1950년 이후 산타랠리 7거래일 동안 S&P500은 평균 1.2% 올랐다(스톡트레이더스 알마낙).",
+   "links": [
+    {
+     "s": "Reuters(thefifthskill 전재)",
+     "u": "https://thefifthskill.com/wall-street-week-ahead-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+    }
+   ]
+  }
+ ],
+ "us_more": [
+  {
+   "time": "12/18 22:59",
+   "title": "프로그레시브, 반려동물 보험사 Fetch 약 12억달러 현금 인수",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/PGR/progressive-announces-agreement-to-acquire-fetch-pet-wvwgeca6omik.html"
+  },
+  {
+   "time": "12/18 22:00",
+   "title": "틸레이, 칼스버그 캐나다 사업 1억캐나다달러에 인수…캐나다 4위 맥주사로",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/TLRY/tilray-brands-to-acquire-carlsberg-s-canadian-business-becoming-52m4jsetwcbc.html"
+  },
+  {
+   "time": "12/18",
+   "title": "스털링 인프라, 버드송 건설 4억500만달러에 인수…현금 3억2,500만달러",
+   "s": "SEC(스털링 8-K)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0000874238/000087423826000128/a20261218ex991pressrelease.htm"
+  },
+  {
+   "time": "12/18 22:00",
+   "title": "올린·헌츠먼 합병 2027년 1월 4일 마무리 예정…시너지 4억달러 넘게 기대",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/HUN/olin-and-huntsman-announce-expected-january-4-closing-date-for-v1vtvtbx3lhm.html"
+  },
+  {
+   "time": "12/18 23:00",
+   "title": "비욘드미트 창업자 이선 브라운 CEO 사임…크리슈나스와미 임시 CEO",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/BYND/beyond-meat-announces-leadership-transition-appoints-brijesh-aemobpsbkigm.html"
+  },
+  {
+   "time": "12/19 02:15",
+   "title": "로켓랩, 미 우주군 2억6,600만달러 계약의 첫 발사 마쳐",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/RKLB/rocket-lab-launches-first-mission-under-record-266m-contract-with-u-sz9oasjz3tr3.html"
+  },
+  {
+   "time": "12/19 06:00",
+   "title": "L3해리스, 버지니아 추진체 공장 10억달러 넘는 증설 착공",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/LHX/l3harris-breaks-ground-on-1-billion-virginia-1tgso9zgpevg.html"
+  },
+  {
+   "time": "12/19 06:01",
+   "title": "다이아몬드백 에너지, 더블이글 자회사 인수 완료",
+   "s": "Stock Titan",
+   "u": "https://www.stocktitan.net/news/FANG/diamondback-energy-inc-announces-closing-of-double-eagle-wso07pa93hyq.html"
+  },
+  {
+   "time": "12/19",
+   "title": "디즈니, 어벤져스: 둠스데이 개봉 주말 흥행 기록 경신 여부 관심",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/19/disney-stock-can-avengers-doomsday-break-the-opening-weekend-record/"
+  }
+ ],
+ "eu": [
+  {
+   "cat": "증시",
+   "time": "12/19 03:36",
+   "title": "유럽증시 1%대 상승 마감…STOXX600 1.13%↑, 기술 1.9%·에너지 1.7%",
+   "body": "18일 STOXX600은 1.13% 오른 643.73, 독일 DAX는 1.15% 오른 25,464.88, 프랑스 CAC40은 0.99%, 영국 FTSE100은 0.84% 올랐다. 기술주 1.9%, 에너지 1.7%, 은행 1.3%가 상승을 이끌었고 베리슈어는 CVC의 인수 추진 보도에 4.8% 뛰었다. DPA에 따르면 한 주 동안 DAX는 약 0.6% 올랐고 CAC40은 0.8% 내렸다.",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261219000019"
+    },
+    {
+     "s": "DPA(Yahoo Finance)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html"
+    }
+   ]
+  },
+  {
+   "cat": "지표",
+   "time": "12/19 03:18",
+   "title": "독일 1월 GfK 소비심리 -31.2로 악화…11월 생산자물가 8.5%↑",
+   "body": "독일 GfK 소비자기후지수(1월)는 -31.2로 전월(-30.1)과 예상(-29.7)보다 나빠졌고, 11월 생산자물가는 전년 대비 8.5% 올라 예상(8.1%)을 웃돌았다. 유로존 10월 경상수지 흑자는 30억유로로 9월(110억유로)보다 줄어 4년 만에 가장 작았다. 분데스방크는 올해 독일 실질 성장률 전망을 1.0%로 6월의 두 배로 올렸다(뉴스핌).",
+   "links": [
+    {
+     "s": "DPA(Yahoo Finance)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html"
+    },
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261219000019"
+    }
+   ]
+  },
+  {
+   "cat": "영국",
+   "time": "12/19",
+   "title": "영국 11월 소매판매 0.3% 늘어 감소 예상 뒤집어…FTSE250 0.8%↑",
+   "body": "영국 11월 소매판매는 전월 대비 0.3% 늘어 로이터 조사 예상(-0.2%)과 달리 증가했지만 석 달 기준으로는 0.1% 느는 데 그쳤다. FTSE250은 0.8% 오른 24,377에 마쳤고 은행주가 1.3%, 에너지주가 2% 넘게 올라 BP 1.6%, 셸 2.2% 상승했다. DPA에 따르면 12월 GfK 소비자신뢰는 -22로 제자리였고 CBI 주문잔고는 -15로 낮아졌다.",
+   "links": [
+    {
+     "s": "Euronext(로이터)",
+     "u": "https://live.euronext.com/en/financial-news/ftse-100-gains-banks-energy-shares-lead-advance"
+    },
+    {
+     "s": "DPA(Yahoo Finance)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html"
+    }
+   ]
+  },
+  {
+   "cat": "ECB·금리",
+   "time": "12/18 19:43",
+   "title": "시장, ECB 6월까지 한 차례 더 인상 반영…프랑스 10년물 2bp↓",
+   "body": "시장은 ECB가 2월에는 동결하고 6월까지 적어도 한 차례 더 올릴 것으로 보고 있으며, UBS는 3월에 3.0%로 올릴 것으로 예상했다. 로이터는 회의 참석자 4명을 인용해 다수 위원이 이르면 3월 인상 여지를 본다고 전했다. 독일 10년물 금리는 3.1806%로 소폭 내렸고 프랑스 10년물은 2bp 내린 4.510%였다(한국시간 18일 19시 무렵).",
+   "links": [
+    {
+     "s": "Investing.com(Yahoo Finance)",
+     "u": "https://finance.yahoo.com/economy/policy/articles/eurozone-bond-yields-track-weekly-104335288.html"
+    }
+   ]
+  },
+  {
+   "cat": "기업",
+   "time": "12/19",
+   "title": "MTU, 멜로즈 인수 검토 밝힌 뒤 주가 주간 16%↓…1월 15일까지 결정",
+   "body": "MTU 에어로 엔진스는 16일 멜로즈 인더스트리스 이사회에 전체 지분 인수 의향을 전했고 18일 인수 제안 가능성을 검토 중이라고 밝혔다. 영국 인수합병 규정상 2027년 1월 15일 오후 5시(런던)까지 제안 여부를 밝혀야 한다. MTU 주가는 18일 크세트라에서 302.10유로로 마감해 한 주 동안 16.18% 내렸고, DPA는 이날 하락률을 10% 가까이로 전했다.",
+   "links": [
+    {
+     "s": "ad-hoc-news",
+     "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/mtu-aero-engines-stock-melrose-review-sets-january-decision-date/70689096"
+    },
+    {
+     "s": "DPA(Yahoo Finance)",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-end-week-higher-181828798.html"
+    }
+   ]
+  },
+  {
+   "cat": "종목",
+   "time": "12/19 06:54",
+   "title": "인피니언 3.6%·아익스트론 4.3%↑…스텔란티스는 JP모건 하향에 장중 5.3%↓",
+   "body": "반도체주가 마이크론 충격에서 회복해 인피니언이 3.6%, 아익스트론이 4.3%, ASML이 1.2% 올랐다. 스텔란티스는 JP모건의 비중 축소 하향에 장중 5.3%까지 밀렸다가 0.7% 올라 마감했고, 노보노디스크는 FDA의 카그리세마 승인에도 2.2% 내렸다. 넥상스는 비아케이블 인수용 유상증자 규모를 21억유로에서 약 15억유로로 줄여 1.6% 올랐다.",
+   "links": [
+    {
+     "s": "MLQ.ai",
+     "u": "https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/"
+    }
+   ]
+  }
+ ],
+ "eu_more": [
+  {
+   "time": "12/18 20:19",
+   "title": "시장, 영란은행 2027년 말까지 두 차례 이상 인상 반영…기준금리 4.5% 안팎",
+   "s": "MarketScreener(로이터)",
+   "u": "https://www.marketscreener.com/news/ftse-100-holds-firm-as-retail-sales-lift-sentiment-ce7850d2d989f721"
+  },
+  {
+   "time": "12/19 00:21",
+   "title": "ECB 위원들 물가 경계 발언 잇따라…카지미르, 물가 대응 아직 안 끝나",
+   "s": "Newsquawk",
+   "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---18th-december-2026"
+  }
+ ],
+ "kr_am": [
+  {
+   "cat": "환율",
+   "time": "12/20 05:00",
+   "title": "원/달러 야간 1,343.5원 마감…신한투자증권, 이번 주 1,340원 안팎 예상",
+   "s": "이데일리",
+   "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01092246645680488"
+  },
+  {
+   "cat": "일정",
+   "time": "12/19 17:00",
+   "title": "이번 주 금융일정: 21일 금감원장 간담회, 22일 11월 PPI, 24일 소비자동향",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261218001087"
+  },
+  {
+   "cat": "전망",
+   "time": "12/18 17:44",
+   "title": "코스피, 美 물가·AI 투자심리 영향권…연말 산타랠리 가능성 점검",
+   "s": "아주경제",
+   "u": "https://www.ajunews.com/view/20261218174458581"
+  },
+  {
+   "cat": "전망",
+   "time": "12/20",
+   "title": "美 증시 사흘째 상승에 코스피 산타랠리 가능성 주목",
+   "s": "네이트 뉴스",
+   "u": "https://m.news.nate.com/view/20261220n01043"
+  }
+ ],
+ "intra": [
+  {
+   "time": "12/21 03:04",
+   "reg": "글로벌",
+   "cat": "원자재",
+   "title": "이라크 바스라항 인근서 유조선 드론 피격…원유 펌핑 일시 중단, 재개 시점 미정",
+   "s": "Euronews",
+   "u": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+  },
+  {
+   "time": "12/20 18:25",
+   "reg": "KR",
+   "cat": "지표",
+   "title": "21일 12월 1~20일 수출 발표…1~10일엔 수출 83.4%·반도체 243.8% 급증",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612201825345775"
+  },
+  {
+   "time": "12/20 18:10",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "정부, 이번 주 경방서 내년 성장률 2.2% 상향 관측…한은은 4.1% 제시, 금융안정보고서도 공개",
+   "s": "한국경제",
+   "u": "https://www.hankyung.com/article/2026122012151"
+  },
+  {
+   "time": "12/20 17:32",
+   "reg": "KR",
+   "cat": "일정",
+   "title": "정부, 23일 오전 10시 2차 공공기관 지방이전 계획 발표…2027년 경제정책방향도 이번 주 공개",
+   "s": "뉴스1",
+   "u": "https://www.news1.kr/politics/president/6392900"
+  },
+  {
+   "time": "12/20 17:11",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "고위당정, 일자리·주거·서민금융 대책 논의…與 대표 “반도체 초과세수로 소비·고용 특단 대책”",
+   "s": "뉴스1",
+   "u": "https://www.news1.kr/politics/assembly/6392883"
+  },
+  {
+   "time": "12/20 15:13",
+   "reg": "KR",
+   "cat": "기업",
+   "title": "대한상의 조사, 기업 60% “회사채 발행 1년 전보다 어려워”…1~10월 공모 발행 34.4%↓",
+   "s": "서울경제",
+   "u": "https://m.sedaily.com/article/20128859"
+  },
+  {
+   "time": "12/20 14:55",
+   "reg": "KR",
+   "cat": "환율",
+   "title": "엔/달러 18일 161.69엔…日 기준금리 1.50%에도 엔화 약세, 원/엔 835원 안팎",
+   "s": "메가경제",
+   "u": "https://megaeconomy.co.kr/news/newsview.php?ncode=1065592528984338"
+  },
+  {
+   "time": "12/20 13:20",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "지난주 코스피 1.70% 올라 5,150…기관 2조2,112억 순매수, 美 11월 PCE 3.7% 예상",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612201227317023"
+  },
+  {
+   "time": "12/20 12:14",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "지난주 외국인 5조3,704억원 순매도…삼성전자 2.4조·SK하이닉스 9,832억 집중, 기타법인 2.8조 매수",
+   "s": "브릿지경제",
+   "u": "https://www.viva100.com/article/20261219500267"
+  },
+  {
+   "time": "12/20 11:16",
+   "reg": "KR",
+   "cat": "전망",
+   "title": "이번 주 코스피: 대신 '수출·美 PCE 확인 땐 산타랠리 유효'·신한 '빅테크 Capex 우려 해소가 관건'",
+   "s": "이데일리",
+   "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01453046645680488"
+  },
+  {
+   "time": "12/20 10:48",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "정부 23일 공공기관 지방이전 계획 발표 앞두고 한은 노조 반발…장외집회·공개토론 촉구",
+   "s": "노컷뉴스",
+   "u": "https://www.nocutnews.co.kr/news/6624449"
+  },
+  {
+   "time": "12/20 09:29",
+   "reg": "KR",
+   "cat": "금융",
+   "title": "내년 실손보험료 평균 8~9% 인상 관측…손보업계 5년 누적 적자 10조1,400억원",
+   "s": "디지털타임스",
+   "u": "https://www.dt.co.kr/article/12101459"
+  },
+  {
+   "time": "12/20 09:15",
+   "reg": "KR",
+   "cat": "ETF",
+   "title": "하반기 신규 ETF 67개 중 반도체 관련 29.9%…상반기 36.8%서 낮아지고 해외형이 53.7%로 역전",
+   "s": "이데일리",
+   "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01239846645680488"
+  },
+  {
+   "time": "12/20 09:00",
+   "reg": "KR",
+   "cat": "배당",
+   "title": "대신증권 집계, 작년 코스피 결산배당금 68%가 기준일 이듬해로 옮겨…올해 배당락 29일·폐장 30일",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612200853488314"
+  },
+  {
+   "time": "12/20 09:00",
+   "reg": "KR",
+   "cat": "금융",
+   "title": "우리은행, SK하이닉스 RE100용 해남 400MW 태양광에 5,819억원 금융주선…국민성장펀드 1,000억원",
+   "s": "이투데이",
+   "u": "https://www.etoday.co.kr/news/view/2662878"
+  },
+  {
+   "time": "12/20 08:33",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "5대 은행 총량관리 가계대출 증가액 연간 목표보다 1.5조원 적어…내년 은행별 목표 3% 안팎 거론",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612200823534612"
+  },
+  {
+   "time": "12/20 07:26",
+   "reg": "KR",
+   "cat": "전망",
+   "title": "NH투자증권, 이번 주(21~24일) 코스피 예상 범위 4,800~5,800 제시…美 PCE 물가 변수",
+   "s": "한국경제",
+   "u": "https://www.hankyung.com/article/2026121896566"
+  },
+  {
+   "time": "12/20 07:00",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "외국인 10~16일 7조8,708억원 순매도…삼성전자 2.8조·SK하이닉스 2.5조 집중",
+   "s": "서울경제",
+   "u": "https://m.sedaily.com/article/20128777"
+  },
+  {
+   "time": "12/20 03:55",
+   "reg": "글로벌",
+   "cat": "원자재",
+   "title": "이란 IRNA “호르무즈 통항 토요일 저녁~일요일 아침 금지(강풍)”…혁명수비대, 피격 유조선 ‘美 전투기 엄호’ 주장",
+   "s": "Investing.com(Yahoo 전재)",
+   "u": "https://www.yahoo.com/news/world/articles/iran-says-two-more-tankers-185504150.html"
+  },
+  {
+   "time": "12/20 01:40",
+   "reg": "글로벌",
+   "cat": "원자재",
+   "title": "이란 “유조선 2척 호르무즈서 기뢰 폭발”…해협 원유 흐름 전쟁 전의 58%(10~16일, 케플러)",
+   "s": "AFP·신화 등 종합(US News America 전재)",
+   "u": "https://usnewsamerica.com/iran-says-two-tankers-caught-fire-after-hitting-mines-in-the-strait-of-hormuz-on-saturday/"
+  },
+  {
+   "time": "12/20 01:16",
+   "reg": "글로벌",
+   "cat": "원자재",
+   "title": "이란 혁명수비대 “호르무즈서 원유 환적 중 유조선 4척 폭발·화재”…로이터 확인 못 해",
+   "s": "Reuters(Irish Times 전재)",
+   "u": "https://www.irishtimes.com/world/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says/"
+  }
+ ],
+ "kr": [
+  {
+   "cat": "증시",
+   "time": "12/18 15:54",
+   "title": "코스피 0.06% 내린 5,150.48로 사흘 만에 하락…장중 5,236 찍고 상승분 반납",
+   "body": "코스피는 3.18포인트 내린 5,150.48에 마쳤다. 5,145.57로 약세 출발해 오전 한때 5,236.44까지 올랐지만 오후 5,113.76까지 밀린 뒤 막판에 낙폭을 줄였다. 이틀 연속 오른 뒤 사흘 만의 하락이며, 코스닥은 3.46포인트(0.47%) 오른 746.92로 마감했다.",
+   "links": [
+    {
+     "s": "아시아경제",
+     "u": "https://view.asiae.co.kr/article/2026121815543639665"
+    },
+    {
+     "s": "마이데일리",
+     "u": "https://www.mydaily.co.kr/page/view/2026121815564281661"
+    },
+    {
+     "s": "연합뉴스(네이트)",
+     "u": "https://m.news.nate.com/view/20261218n22005"
+    }
+   ]
+  },
+  {
+   "cat": "수급",
+   "time": "12/18 16:11",
+   "title": "외국인 11거래일째 코스피 순매도…기관 매수로 받아냈지만 지수는 약보합",
+   "body": "유가증권시장에서 외국인은 2,949억원, 개인은 1,997억원을 순매도했고 기관은 4,228억원을 순매수했다. 외국인 매도는 11거래일 연속 이어졌지만 규모는 앞선 날들보다 줄었다. 매체별로 집계가 달라 파이낸셜뉴스는 외국인 6,043억원 순매도·기관 5,718억원 순매수로 전했다.",
+   "links": [
+    {
+     "s": "서울신문",
+     "u": "https://www.seoul.co.kr/news/economy/securities/2026/12/18/20261218500242"
+    },
+    {
+     "s": "글로벌이코노믹",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/202612181546344606923c501012_1"
+    },
+    {
+     "s": "파이낸셜뉴스",
+     "u": "https://www.fnnews.com/news/202612181559232585"
+    }
+   ]
+  },
+  {
+   "cat": "업종",
+   "time": "12/18 15:56",
+   "title": "전기·가스 4.18% 급락, 운송장비 2.42%·건설 2.16% 강세…현대차 2.83%↑",
+   "body": "업종별로는 전기·가스(-4.18%)와 비금속(-2.24%)이 크게 내렸고 운송장비·부품(+2.42%), 건설(+2.16%), 기계·장비(+1.12%)가 올랐다. 현대차는 2.83% 오른 27만2,500원에 마쳤다. 페루 잠수함 협력 확대 소식이 나온 조선주와 수주 소식이 나온 건설주로 매수세가 몰렸다.",
+   "links": [
+    {
+     "s": "마이데일리",
+     "u": "https://www.mydaily.co.kr/page/view/2026121815564281661"
+    },
+    {
+     "s": "아시아경제",
+     "u": "https://view.asiae.co.kr/article/2026121815543639665"
+    },
+    {
+     "s": "머니투데이(네이트)",
+     "u": "https://m.news.nate.com/view/20261218n22203"
+    }
+   ]
+  },
+  {
+   "cat": "반도체",
+   "time": "12/18 15:52",
+   "title": "미 반도체지수 8.65% 급등에도 삼성전자 0.50%↓·SK하이닉스 0.08%↑에 그쳐",
+   "body": "삼성전자는 0.50% 내린 17만8,100원, SK하이닉스는 0.08% 오른 122만5,000원에 마감했고 SK스퀘어는 1.39% 내렸다. 간밤 필라델피아 반도체지수가 8.65% 올랐지만 외국인 매도와 차익실현에 반도체 대형주는 보합권에 머물렀다. 마이크론이 호실적에도 다음 분기 전망 실망으로 시간외에서 밀린 점도 부담이 됐다.",
+   "links": [
+    {
+     "s": "직썰",
+     "u": "https://www.ziksir.com/news/articleView.html?idxno=157612"
+    },
+    {
+     "s": "마이데일리",
+     "u": "https://www.mydaily.co.kr/page/view/2026121815564281661"
+    }
+   ]
+  },
+  {
+   "cat": "증시",
+   "time": "12/18 16:05",
+   "title": "코스닥 0.47% 오른 746.92…알테오젠·보로노이 등 바이오 강세, 레인보우로보틱스 4.53%↓",
+   "body": "코스닥은 장중 750선 위까지 올랐다가 상승폭을 줄여 746.92로 마쳤다. 외국인 722억원·기관 1,059억원 순매수였고 보로노이(3.73%)·알테오젠(2.59%)·삼천당제약(1.37%) 등 제약주와 에코프로비엠·에코프로가 올랐다. 신한투자증권은 모더나·MSD 병용 임상 2상 호조 소식에 바이오로 수급이 들어왔다고 설명했고, 레인보우로보틱스(-4.53%)·로보티즈(-1.65%)는 내렸다.",
+   "links": [
+    {
+     "s": "글로벌이코노믹",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/202612181546344606923c501012_1"
+    },
+    {
+     "s": "아시아경제",
+     "u": "https://view.asiae.co.kr/article/2026121815543639665"
+    }
+   ]
+  },
+  {
+   "cat": "특징주",
+   "time": "12/18 15:53",
+   "title": "현대모비스 5.64% 오른 41만2,000원…1.6조 매수청구에도 램프 분할 유지",
+   "body": "현대모비스는 18일 임시이사회에서 주식매수청구가 철회 검토 기준(2,300억원)의 약 7배인 1조6,000억원에 이르렀는데도 램프사업 물적분할을 예정대로 추진하고 청구 물량을 전량 사들이기로 했다. 취득 자사주 대부분은 내년 중 소각할 계획이며, 한국투자증권은 소각 시 EPS가 약 4.6% 높아진다고 추산했다. 주가는 5.64% 오른 41만2,000원에 마감했다.",
+   "links": [
+    {
+     "s": "스페셜타임스",
+     "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499962"
+    },
+    {
+     "s": "아이뉴스24",
+     "u": "https://m.inews24.com/v/2038884"
+    }
+   ]
+  },
+  {
+   "cat": "환율",
+   "time": "12/18 15:35",
+   "title": "원/달러 6.7원 내린 1,338.1원에 주간 마감…위험선호 회복·유로 강세",
+   "body": "원/달러 환율은 오후 3시30분 기준 전 거래일보다 6.7원 내린 1,338.1원으로 주간 거래를 마쳤다. 장 초반에는 1,336.8원에 거래되기도 했다. 미국 기술주 반등으로 위험선호가 살아나고 ECB 금리 인상으로 유로화가 강해진 점이 달러 약세 요인으로 꼽혔다.",
+   "links": [
+    {
+     "s": "아시아경제",
+     "u": "https://view.asiae.co.kr/article/2026121815354201003"
+    },
+    {
+     "s": "뉴스1",
+     "u": "https://www.news1.kr/finance/market-exr/6391190"
+    }
+   ]
+  },
+  {
+   "cat": "채권",
+   "time": "12/18 11:42",
+   "title": "국고채 금리 일제히 상승…3년물 장중 3.549%·10년물 3.682%",
+   "body": "18일 오전 서울 채권시장에서 국고채 3년물 금리는 전일보다 3.9bp 오른 연 3.549%, 10년물은 3.7bp 오른 3.682%를 기록했다. 5년물은 5.2bp 오른 3.612%, 2년물은 3.0bp 오른 3.645%였다. 마감 금리가 아닌 오전 장중 값이다.",
+   "links": [
+    {
+     "s": "연합뉴스(네이트)",
+     "u": "https://m.news.nate.com/view/20261218n14150"
+    },
+    {
+     "s": "연합뉴스(뉴스통 전재)",
+     "u": "https://www.newstong.co.kr/view3.aspx?seq=14891904"
+    }
+   ]
+  },
+  {
+   "cat": "기업",
+   "time": "12/18 12:07",
+   "title": "삼성물산, 싱가포르 세노코 1GW 복합화력발전소 1조8,770억원 단독 수주",
+   "body": "삼성물산 건설부문은 싱가포르 3대 발전사 중 하나인 세노코 에너지가 발주한 1GW급 가스복합화력발전소를 설계·조달·시공(EPC) 일괄 방식으로 단독 수주했다. 노후 오일 발전소를 철거한 부지에 2개 발전 블록을 짓는 사업으로, 내년 1월 착공해 2030년 상업운전이 목표다.",
+   "links": [
+    {
+     "s": "비즈니스워치",
+     "u": "https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0008"
+    },
+    {
+     "s": "뉴데일리",
+     "u": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850130.html"
+    }
+   ]
+  },
+  {
+   "cat": "공시",
+   "time": "12/18 11:48",
+   "title": "대우건설·현대건설, 파푸아뉴기니 Papua LNG 공사 수주 공시…대우건설은 매출의 24.46%",
+   "body": "대우건설은 파푸아뉴기니 Papua LNG 업스트림 중앙처리시설·웰패드 EPC 계약을 공시했으며 전체 계약 규모는 약 3조2,169억원, 이번 공시 금액은 매출액의 24.46%다. 현대건설은 같은 프로젝트의 다운스트림 공사를 따내 지분 40%에 해당하는 약 1조787억원(매출액의 3.47%)을 공시했다. 계약 상대는 모두 Mobil PNG Gas Holdings다.",
+   "links": [
+    {
+     "s": "스페셜타임스",
+     "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499865"
+    },
+    {
+     "s": "스페셜타임스",
+     "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499956"
+    }
+   ]
+  },
+  {
+   "cat": "기업",
+   "time": "12/18 14:24",
+   "title": "농기계업체 대동, 회생절차 개시 신청·ARS 요청…563억 유상증자 철회",
+   "body": "대동은 18일 서울회생법원에 회생절차 개시를 신청하고 자율구조조정지원(ARS) 프로그램 적용도 요청했다. 단기 차입금 만기가 몰리고 차환 여건이 나빠졌다는 설명으로, 3분기 말 연결 기준 현금성자산은 557억원인데 단기차입금은 7,388억원이었다. 진행 중이던 563억원 규모 유상증자는 철회했다.",
+   "links": [
+    {
+     "s": "머니투데이",
+     "u": "https://www.mt.co.kr/future/2026/12/18/2026121813434331477"
+    },
+    {
+     "s": "한국경제",
+     "u": "https://www.hankyung.com/article/2026121887567"
+    },
+    {
+     "s": "서울경제",
+     "u": "https://m.sedaily.com/article/20128527"
+    }
+   ]
+  },
+  {
+   "cat": "IPO",
+   "time": "12/18 16:09",
+   "title": "다비오, 코스닥 상장 첫날 공모가 1만원 대비 180% 오른 2만8,000원 마감",
+   "body": "위성·드론 영상 AI 분석업체 다비오는 공모가(1만원)보다 51.30% 높은 1만5,130원에 시작해 장중 3만2,000원까지 오른 뒤 2만8,000원에 마쳤다. 공모가는 희망범위 하단보다 낮게 정해졌고 공모 주식 수도 85만주로 줄어 최종 공모액은 85억원이었다.",
+   "links": [
+    {
+     "s": "디지털데일리",
+     "u": "https://www.ddaily.co.kr/page/view/2026121815213072905"
+    },
+    {
+     "s": "글로벌이코노믹",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/20261218095128146744093b5d4e_1"
+    }
+   ]
+  }
+ ],
+ "kr_more": [
+  {
+   "time": "12/18 15:17",
+   "title": "카운터포인트, 삼성전자 올해 D램 점유율 38%로 1위 복귀 전망…SK하이닉스 28%",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261218000894"
+  },
+  {
+   "time": "12/18 09:01",
+   "title": "유안타증권, 두산에너빌리티 목표가 14만9,000원→8만6,000원…원전 본계약 지연 반영, ‘매수’ 유지",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612180900164371"
+  },
+  {
+   "time": "12/18 09:05",
+   "title": "하나증권, 삼성E&A 목표가 7만3,000원→8만1,000원…계열사 설비투자 수주 확대 근거",
+   "s": "글로벌이코노믹",
+   "u": "https://www.g-enews.com/article/Economy/2026/12/20261218085509627344093b5d4e_1"
+  },
+  {
+   "time": "12/18 10:06",
+   "title": "iM증권 “AI 수익화 시작”…엔비디아 12개월 선행 PER 7.3배로 2021년 이후 최저",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261218000341"
+  },
+  {
+   "time": "12/18 15:31",
+   "title": "DL이앤씨, 부천 중동역 서측 공공주택 복합사업 7,595억원 우선협상대상자 선정",
+   "s": "서울경제",
+   "u": "https://m.sedaily.com/article/20128527"
+  },
+  {
+   "time": "12/18",
+   "title": "SK이노베이션, SK인천석유화학 지분 50% 9,185억원에 처분 결정…2027년 3월 말 종결 예정",
+   "s": "글로벌이코노믹",
+   "u": "https://www.g-enews.com/article/Economy/2026/12/202612180822011655923c501012_1"
+  },
+  {
+   "time": "12/18 12:00",
+   "title": "국가데이터처, 소비자물가 기준연도 2025년으로 개편…마라탕·스마트워치 등 10개 품목 추가",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261218000289"
+  },
+  {
+   "time": "12/18 15:24",
+   "title": "종투사 중소형주 리포트 25% 의무화 앞두고 증권사들 기존 인력 재배치 검토",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261218000841"
+  },
+  {
+   "time": "12/18 15:20",
+   "title": "HS화성, LH 안산장상 A-12BL 아파트 1공구 수주…매출액 대비 11.5%",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499949"
+  },
+  {
+   "time": "12/18 14:22",
+   "title": "계룡건설, LH 남양주왕숙 S-8BL 아파트 13공구 수주…매출액 대비 3.32%",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499918"
+  }
+ ],
+ "cal": [
+  {
+   "when": "12/21",
+   "c": "KR",
+   "what": "12월 1~20일 수출",
+   "note": "반도체 수출 호조 예상(이데일리)",
+   "links": [
+    {
+     "s": "이데일리",
+     "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01092246645680488"
+    },
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2662881"
+    }
+   ]
+  },
+  {
+   "when": "12/21",
+   "c": "US",
+   "what": "앤트로픽 나스닥100 편입 발효(현지 21일 개장)",
+   "note": "",
+   "links": [
+    {
+     "s": "Stocks Today",
+     "u": "https://stockstoday.com/anthropics-index-debut-looms-as-the-fed-tempers-the-rally/"
+    }
+   ]
+  },
+  {
+   "when": "12/21 10:00",
+   "c": "KR",
+   "what": "금감원장 출입기자단 간담회·한은 금통위 본회의(비통방)",
+   "note": "",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261218001087"
+    }
+   ]
+  },
+  {
+   "when": "12/21 10:15",
+   "c": "CN",
+   "what": "중국 12월 대출우대금리(LPR)",
+   "note": "1년 3.00%·5년 3.50% 동결 예상",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+     "s": "LiteFinance",
+     "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    }
+   ]
+  },
+  {
+   "when": "12/22 00:00",
+   "c": "EU",
+   "what": "유로존 12월 소비자신뢰 속보치",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ]
+  },
+  {
+   "when": "12/22 06:00",
+   "c": "KR",
+   "what": "한국은행 11월 생산자물가지수(잠정)",
+   "note": "",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261218001087"
+    }
+   ]
+  },
+  {
+   "when": "12/22 16:00",
+   "c": "UK",
+   "what": "영국 3분기 GDP 확정치·11월 공공부문 순차입",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+     "s": "LiteFinance",
+     "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    }
+   ]
+  },
+  {
+   "when": "12/23 00:00",
+   "c": "US",
+   "what": "콘퍼런스보드 12월 소비자신뢰지수·리치먼드 연은 제조업지수",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+     "s": "LiteFinance",
+     "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    }
+   ]
+  },
+  {
+   "when": "12/23 11:00",
+   "c": "KR",
+   "what": "한국은행 금융안정보고서(2026년 12월)",
+   "note": "",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261218001087"
+    }
+   ]
+  },
+  {
+   "when": "12/23 22:30",
+   "c": "US",
+   "what": "3분기 GDP 확정치·11월 PCE 물가·개인소비·내구재 수주",
+   "note": "PCE 전년 대비 3.7%(전월 3.8%)·근원 3.3% 예상, 근원 전월 대비 0.2%(이데일리)",
+   "links": [
+    {
+     "s": "이데일리",
+     "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01092246645680488"
+    },
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ]
+  },
+  {
+   "when": "12/24 00:00",
+   "c": "US",
+   "what": "11월 신규 주택 판매",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ]
+  },
+  {
+   "when": "12/24 06:00",
+   "c": "KR",
+   "what": "한국은행 12월 소비자동향조사",
+   "note": "",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261218001087"
+    }
+   ]
+  },
+  {
+   "when": "12/24",
+   "c": "글로벌",
+   "what": "독일·스위스·이탈리아 휴장, 미국·영국 조기 폐장",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ]
+  },
+  {
+   "when": "12/24",
+   "c": "JP",
+   "what": "우에다 일본은행 총재 연설",
+   "note": "BOJ 18일 1.5%로 인상",
+   "links": [
+    {
+     "s": "이데일리",
+     "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01092246645680488"
+    },
+    {
+     "s": "LiteFinance",
+     "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    }
+   ]
+  },
+  {
+   "when": "12/25",
+   "c": "글로벌",
+   "what": "성탄절 휴장(미국·영국·유럽)",
+   "note": "",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+   ]
+  },
+  {
+   "when": "12/25",
+   "c": "JP",
+   "what": "일본 12월 도쿄 소비자물가",
+   "note": "11월 2.8%·근원 2.9%",
+   "links": [
+    {
+     "s": "Newsquawk",
+     "u": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    },
+    {
+     "s": "이데일리",
+     "u": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01092246645680488"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "일요일이라 미국·유럽 새 장이 없어 18일(금) 마감 기준이다.",
+  "원/달러: 일요일엔 야간 거래가 없다. 이데일리(20일 05:00) 기사의 19일 새벽 2시 야간 종가 1,343.5원(주간 1,338.1원 대비 +5.4원)으로 바꿨다.",
+  "코스피200 야간선물: 19일 06:00 마감분 기사를 찾지 못해 칸을 넣지 않았다.",
+  "금·브렌트유: 주말이라 FMP 금 quote 등락률이 0으로 나와 FMP 일봉(12/17 3,734.60→12/18 3,677.9)으로 계산했다. 두 칸 모두 18일 정산가(Edge 주간 원자재 요약과 같음)라 '12/18 마감'으로 적었다.",
+  "S&P 500 FMP 일봉이 7,301.33으로 고쳐져(전날 판 7,304.71·+1.50%) 기사 종가와 같아졌다.",
+  "유럽 지수: STOXX600·DAX는 뉴스핌(DPA 등락률과 같음) 값이다. MLQ.ai는 STOXX600 644.30(+1.22%)·DAX 25,479.01(+1.21%)·유로스톡스50 6,124.75(+1.21%)·FTSE100 10,707.22(+1.05%)로 다르다. 유로스톡스50은 FMP와 0.06%p 차이지만 같은 기사의 FTSE100이 FMP·뉴스핌 종가와 어긋나 FMP 값을 유지했다.",
+  "분량: 미국 헤드라인 9건(목표 10~15건, 1건 모자람), 유럽 헤드라인 2건(목표 5~8건, 3건 모자람) — 주말이라 36시간 안의 날짜 확인 기사가 적었다.",
+  "알자지라·유로넥스트·ad-hoc-news 기사는 표시 시각의 시간대가 불확실해 날짜만 적었다.",
+  "FMP 실적 캘린더(12/20~12/22)에 일정이 없다.",
+  "목표가 변동: 리서치 리포트 데이터가 18일 18:07 이후 갱신되지 않아 17·18일 발간분이다."
+ ]
+}
