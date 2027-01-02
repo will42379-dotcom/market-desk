@@ -1,0 +1,1216 @@
+{
+ "date": "2026-12-28",
+ "label": "12월 28일 (월)",
+ "generated": "2026-12-29 05:13",
+ "gen_g": "2026-12-28 06:38",
+ "gen_kr": "2026-12-28 16:38",
+ "gen_intra": "2026-12-29 05:13",
+ "lead": "성탄 연휴와 주말로 미국·유럽은 24일 마감이 그대로다(S&P500 0.71%↑). 이란은 27일 새벽 호르무즈에서 유조선 4척이 또 기뢰에 피격됐다고 밝혔고, 이번 주 30일(현지) FOMC 의사록이 나온다.",
+ "kr_lead": "코스피는 반도체·자동차 약세와 개인 2조원대 매도에 2.05% 내린 5,139.09, 코스닥은 0.06% 오른 737.70, 원/달러는 1.7원 오른 1,335.8원에 마쳤다.",
+ "us_session": "12/24(목) 마감",
+ "eu_session": "12/24(목) 마감",
+ "kr_session": "12/28(월) 마감",
+ "market": [
+  {
+   "name": "S&P 500",
+   "v": 7417.06,
+   "d": 2,
+   "chg": -0.19,
+   "cu": "%",
+   "t": "12/29 05:10",
+   "src": "FMP"
+  },
+  {
+   "name": "나스닥",
+   "v": 25072.95,
+   "d": 2,
+   "chg": -0.45,
+   "cu": "%",
+   "t": "12/29 05:10",
+   "src": "FMP"
+  },
+  {
+   "name": "다우",
+   "v": 50504.74,
+   "d": 2,
+   "chg": -0.07,
+   "cu": "%",
+   "t": "12/29 05:10",
+   "src": "FMP"
+  },
+  {
+   "name": "STOXX 600",
+   "v": 658.29,
+   "d": 2,
+   "chg": 0.19,
+   "cu": "%",
+   "t": "12/24 마감",
+   "src": "Reuters"
+  },
+  {
+   "name": "유로스톡스50",
+   "v": 6257.19,
+   "d": 2,
+   "chg": 0.25,
+   "cu": "%",
+   "t": "12/25 02:00",
+   "src": "FMP"
+  },
+  {
+   "name": "독일 DAX",
+   "v": 26305.62,
+   "d": 2,
+   "chg": 1.41,
+   "cu": "%",
+   "t": "12/23 마감",
+   "src": "MLQ.ai"
+  },
+  {
+   "name": "영국 FTSE 100",
+   "v": 10946.32,
+   "d": 2,
+   "chg": 0.36,
+   "cu": "%",
+   "t": "12/24 마감",
+   "src": "Share Talk"
+  },
+  {
+   "name": "코스피",
+   "v": 5139.09,
+   "d": 2,
+   "chg": -2.05,
+   "cu": "%",
+   "t": "12/28 마감",
+   "src": "뉴스핌"
+  },
+  {
+   "name": "코스닥",
+   "v": 737.7,
+   "d": 2,
+   "chg": 0.06,
+   "cu": "%",
+   "t": "12/28 마감",
+   "src": "뉴스핌"
+  },
+  {
+   "name": "VIX",
+   "v": 15.59,
+   "d": 2,
+   "chg": 5.2,
+   "cu": "%",
+   "t": "12/29 05:10",
+   "src": "FMP"
+  },
+  {
+   "name": "미 국채 2년",
+   "v": 4.85,
+   "d": 2,
+   "unit": "%",
+   "chg": -1,
+   "cu": "bp",
+   "t": "12/24",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "미 국채 10년",
+   "v": 5.04,
+   "d": 2,
+   "unit": "%",
+   "chg": 1,
+   "cu": "bp",
+   "t": "12/24",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "미 국채 30년",
+   "v": 5.43,
+   "d": 2,
+   "unit": "%",
+   "chg": 1,
+   "cu": "bp",
+   "t": "12/24",
+   "src": "FMP(재무부)"
+  },
+  {
+   "name": "원/달러",
+   "v": 1335.8,
+   "d": 1,
+   "unit": "원",
+   "chg": 1.7,
+   "cu": "원",
+   "t": "12/28 15:30",
+   "src": "서울경제"
+  },
+  {
+   "name": "금 ($/oz)",
+   "v": 3602.1,
+   "d": 1,
+   "chg": -1.22,
+   "cu": "%",
+   "t": "12/29 05:00",
+   "src": "FMP"
+  },
+  {
+   "name": "브렌트유 ($/bbl)",
+   "v": 88.22,
+   "d": 2,
+   "chg": 0.0,
+   "cu": "%",
+   "t": "12/29 05:10",
+   "src": "FMP"
+  }
+ ],
+ "stocks": [
+  {
+   "sym": "NVDA",
+   "name": "엔비디아",
+   "v": 141.94,
+   "chg": 0.07,
+   "note": "연초 대비 24.0% 하락, S&P500 비중 5.34%로 축소(24/7 Wall St.)"
+  },
+  {
+   "sym": "MSFT",
+   "name": "마이크로소프트",
+   "v": 464.57,
+   "chg": -0.44,
+   "note": ""
+  },
+  {
+   "sym": "AAPL",
+   "name": "애플",
+   "v": 344.44,
+   "chg": -0.36,
+   "note": ""
+  },
+  {
+   "sym": "GOOGL",
+   "name": "알파벳",
+   "v": 290.53,
+   "chg": -0.81,
+   "note": ""
+  },
+  {
+   "sym": "AMZN",
+   "name": "아마존",
+   "v": 273.93,
+   "chg": -0.1,
+   "note": ""
+  },
+  {
+   "sym": "META",
+   "name": "메타",
+   "v": 729.29,
+   "chg": -1.03,
+   "note": ""
+  },
+  {
+   "sym": "TSLA",
+   "name": "테슬라",
+   "v": 384.25,
+   "chg": -2.36,
+   "note": ""
+  },
+  {
+   "sym": "AMD",
+   "name": "AMD",
+   "v": 478.17,
+   "chg": -0.61,
+   "note": "대중 칩 수출통제법으로 매출 타격 가능성 거론(로이터)"
+  }
+ ],
+ "us": [
+  {
+   "cat": "지정학",
+   "time": "12/27 20:09",
+   "title": "이란 \"27일 새벽 호르무즈서 유조선 4척 또 기뢰 피격·화재\"…혁명수비대·정규군 각 2척",
+   "body": "신화통신에 따르면 이란 해군은 27일(현지) 새벽 호르무즈 해협에서 유조선 4척이 기뢰에 부딪혀 폭발·화재가 났다고 밝혔다. 혁명수비대(IRGC) 해군은 해협 서쪽과 오만 알가남섬 북쪽에서 선박 간 환적으로 원유를 '밀수'하던 2척이, 정규군 해군은 해협 동쪽 '금지 구역'에 경고를 무시하고 들어온 2척이 피격됐다고 주장했다. 독립적인 확인은 나오지 않았다.",
+   "links": [
+    {
+     "s": "신화통신",
+     "u": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html"
+    },
+    {
+     "s": "The Nation",
+     "u": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz"
+    },
+    {
+     "s": "China Daily",
+     "u": "https://www.chinadaily.com.cn/a/202612/27/WS6b30f97ae4b03ebf851a4988.html"
+    }
+   ]
+  },
+  {
+   "cat": "연준",
+   "time": "12/27",
+   "title": "월가 이번 주 초점은 30일 FOMC 의사록…시장은 1월 포함 내년 최소 2회 인상 반영",
+   "body": "로이터의 주간 전망에 따르면 연휴로 짧아진 이번 주에는 시장을 움직일 일정이 적고, 30일(현지) 공개될 12월 8~9일 FOMC 의사록이 가장 큰 이벤트다. 연준은 올해 두 차례 0.25%p 올렸고, LSEG 기준 시장은 1월 말 회의를 포함해 내년 최소 두 차례 추가 인상을 반영하고 있다. S&P500은 최근 기술주 주도로 반등했지만 10월 6일 고점보다 5% 넘게 낮고, 올해 상승률은 8% 안팎이다.",
+   "links": [
+    {
+     "s": "Business Day(로이터)",
+     "u": "https://www.businessday.co.za/markets/2026-12-27-wall-street-week-ahead-fed-minutes-to-close-out-volatile-year-for-us-stocks/"
+    }
+   ]
+  },
+  {
+   "cat": "무역",
+   "time": "12/28 02:43",
+   "title": "中 상무부, 美 무역관행 조사 2건 종결…결론은 \"적절한 때 발표\"",
+   "body": "로이터에 따르면 중국 상무부는 27일 미국의 무역관행이 공급망을 교란하고 친환경 제품 교역을 방해한다며 3월 27일 시작한 조사 2건을 마쳤다고 밝혔지만 결과는 공개하지 않았다. 두 조사는 미국이 같은 달 중국 등 16개 교역국의 과잉생산과 강제노동을 겨냥해 시작한 301조 조사에 대응한 것으로, 9월에 기한을 12월 27일로 3개월 늘렸었다. 미·중은 최근 무역 휴전을 7월 10일까지 6개월 연장했으나, 중국은 미국의 AI칩 수출통제법에 대한 보복을 검토하고 있다.",
+   "links": [
+    {
+     "s": "GV Wire(로이터)",
+     "u": "https://gvwire.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/"
+    }
+   ]
+  },
+  {
+   "cat": "중국",
+   "time": "12/27 19:28",
+   "title": "中 11월 공업이익 4.9% 증가로 둔화…1~11월 14.8%↑, 전자 103%↑·자동차 28.5%↓",
+   "body": "중국 국가통계국 발표에 따르면 11월 규모 이상 공업기업 이익은 전년보다 4.9% 늘어 10월(20.1%)보다 증가 폭이 크게 줄었다. 1~11월 누적 이익은 7조4,500억위안으로 14.8% 늘었지만 1~10월(16%)보다 낮아졌다. 컴퓨터·통신 등 전자업종 이익은 103.1% 늘어난 반면 자동차는 28.5%, 가구는 41.7% 줄었다.",
+   "links": [
+    {
+     "s": "Poland Insight",
+     "u": "https://polandinsight.com/china-industrial-profits-november-2026/"
+    },
+    {
+     "s": "IANS(Social News XYZ 전재)",
+     "u": "https://www.socialnews.xyz/2026/12/27/chinas-industrial-profits-plunge-in-november-amid-weak-local-demand"
+    }
+   ]
+  },
+  {
+   "cat": "지정학",
+   "time": "12/26 22:05",
+   "title": "이란 \"25~26일 호르무즈서 유조선 5척 기뢰 피격·화재\"…무단 통항 경고",
+   "body": "신화통신에 따르면 이란 정규군 해군은 25일 밤 해협 동쪽에서 유조선 2척, 26일 새벽 1척이 기뢰에 부딪혀 불탔다고 밝혔다. 혁명수비대(IRGC) 해군도 해협 서쪽에서 2척이 기뢰에 피격됐다며 이 배들이 미군 항공기 엄호 아래 몰래 원유를 옮기려 했다고 주장했다. IRGC는 관제센터와 조율 없이 통항하는 선박에 경고했다.",
+   "links": [
+    {
+     "s": "The Star(신화 전재)",
+     "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/iran-says-five-oil-tankers-ablaze-after-hitting-mines-in-hormuz-strait-on-boxing-day"
+    },
+    {
+     "s": "Africanews(AP)",
+     "u": "https://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/"
+    }
+   ]
+  },
+  {
+   "cat": "반도체",
+   "time": "12/26 22:18",
+   "title": "엔비디아 올해 24% 하락…S&P500 동일가중이 시총가중을 5.2%p 앞서",
+   "body": "24/7 월스트리트에 따르면 엔비디아는 연초 186.50달러에서 24일 141.83달러로 올해 24.0% 떨어졌다. 같은 기간 동일가중 ETF(RSP)는 13.7%, SPY는 8.6% 올라 격차가 2022년 이후 가장 컸다. S&P500 안 엔비디아 비중은 5월 8.9%에서 5.34%로 줄었고, 엔비디아를 빼면 지수 상승률은 약 11%라고 계산했다.",
+   "links": [
+    {
+     "s": "24/7 Wall St.",
+     "u": "https://247wallst.com/investing/2026/12/26/nvidia-is-down-24-and-the-rest-of-the-sp-500-is-finally-winning/"
+    }
+   ]
+  }
+ ],
+ "us_more": [],
+ "eu": [
+  {
+   "cat": "소비",
+   "time": "12/27 03:25",
+   "title": "英 박싱데이 유동인구 오후 5시까지 11%↓…폭우에 번화가 15.5% 감소",
+   "body": "MRI 소프트웨어 집계로 26일 영국 소매 상권 전체 방문객은 오후 5시까지 지난해보다 11% 줄었다고 PA통신이 전했다. 번화가는 15.5%, 리테일파크는 10.8%, 쇼핑센터는 2% 감소했다. 바클레이스는 올해 박싱데이 지출을 약 30억파운드로 지난해 36억파운드보다 적게 내다봤다(BBC).",
+   "links": [
+    {
+     "s": "PA(Newark Advertiser 전재)",
+     "u": "https://www.newarkadvertiser.co.uk/national/boxing-day-sales-dampened-by-heavy-rain-as-high-street-footfall-drops-175930/"
+    },
+    {
+     "s": "BBC(Yahoo Finance 전재)",
+     "u": "https://finance.yahoo.com/economy/articles/boxing-day-sales-off-steady-134706240.html"
+    }
+   ]
+  }
+ ],
+ "eu_more": [],
+ "kr_am": [],
+ "intra": [
+  {
+   "time": "12/29 04:35",
+   "reg": "US",
+   "cat": "증시",
+   "title": "뉴욕증시 동부 2시25분 S&P500 0.2%↓·나스닥 0.4%↓…마이크론 2%↓, 달러트리 4.2%↑",
+   "s": "AP(WDIO 전재)",
+   "u": "https://www.wdio.com/ap-top-news/us-stocks-lower-following-us-strikes-on-cuba-pullback-in-big-tech-stocks/"
+  },
+  {
+   "time": "12/29 04:18",
+   "reg": "EU",
+   "cat": "증시",
+   "title": "유럽증시 얇은 거래 속 상승 마감…STOXX600 0.44%↑·DAX 0.57%↑, 라인메탈 3.7%↑",
+   "s": "dpa(Yahoo Finance 전재)",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+  },
+  {
+   "time": "12/29 03:43",
+   "reg": "US",
+   "cat": "전망",
+   "title": "골드만삭스 \"내년 AI 투자 5천억달러 더 늘어 2027년 말 연율 1.4조달러\"…기업투자 6%대 증가 전망",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  },
+  {
+   "time": "12/29 03:10",
+   "reg": "US",
+   "cat": "금리",
+   "title": "美 5년물 국채 입찰 뒤 5년 금리 상승…입찰 직후 4.8841%",
+   "s": "SquawkNews(전재)",
+   "u": "https://squawknews.com/brief/livecast/2026-12-28"
+  },
+  {
+   "time": "12/29 02:36",
+   "reg": "US",
+   "cat": "증시",
+   "title": "뉴욕증시 동부 12시11분 S&P500 0.4%↓ 7,403·나스닥 0.7%↓…VIX 16.05, 모더나 8.2%↓",
+   "s": "TheStreet Pro",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+  },
+  {
+   "time": "12/29 00:46",
+   "reg": "US",
+   "cat": "증시",
+   "title": "뉴욕증시 동부 10시30분 S&P500 0.35%↓ 7,405·나스닥 0.65%↓·다우 0.12%↓…통신서비스 1.15%↓ 최약세",
+   "s": "Edge Consultancy",
+   "u": "https://edgeconsultancykw.com/us-market-wrap-28-december-2026/"
+  },
+  {
+   "time": "12/28 23:34",
+   "reg": "US",
+   "cat": "증시",
+   "title": "뉴욕증시 하락 출발…S&P500 0.48%↓ 7,395·나스닥 0.62%↓·다우 0.16%↓, 칩 법안·쿠바 공습 부담",
+   "s": "Reuters(WTAQ 전재)",
+   "u": "https://wtaq.com/2026/12/28/wall-st-opens-lower-as-china-chips-bill-cuba-strikes-weigh/"
+  },
+  {
+   "time": "12/28 23:33",
+   "reg": "US",
+   "cat": "특징주",
+   "title": "美 쿠바 타격 여파 로열캐리비안 개장 전 3.84%↓(약 298달러)…록히드마틴 0.63%↑, 주간 7.91%↑",
+   "s": "24/7 Wall St.",
+   "u": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/"
+  },
+  {
+   "time": "12/28 22:21",
+   "reg": "US",
+   "cat": "특징주",
+   "title": "FAA, 美 항공사 쿠바 영공 운항 금지…아메리칸·델타·유나이티드·제트블루 개장 전 2% 넘게↓",
+   "s": "Yahoo Finance",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  },
+  {
+   "time": "12/28 20:12",
+   "reg": "KR",
+   "cat": "기업",
+   "title": "카카오엔터프라이즈, 카카오클라우드 관리자 계정 탈취로 인증키 등 유출 정황",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725836"
+  },
+  {
+   "time": "12/28 19:42",
+   "reg": "US",
+   "cat": "선물",
+   "title": "美 개장 전 마이크론·인텔·AMD·엔비디아 2% 넘게↓…나스닥100 선물 0.92%↓(동부 5시40분)",
+   "s": "TipRanks",
+   "u": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+  },
+  {
+   "time": "12/28 19:20",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "스코넥엔터테인먼트 상장폐지 결정…30일~내년 1월 11일 정리매매, 1월 12일 상폐",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725835"
+  },
+  {
+   "time": "12/28 19:15",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "FIU, 미신고 코인 사업자 9곳 접속차단 요청…수사기관 통보 누적 56곳",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725801"
+  },
+  {
+   "time": "12/28 19:14",
+   "reg": "KR",
+   "cat": "금융",
+   "title": "교보증권, 비로그인 조회 서비스 통해 고객 857명·임직원 135명 개인정보 유출",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725802"
+  },
+  {
+   "time": "12/28 18:50",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "HLB이노베이션 진양곤 대표, 장내매수·무상신주로 2만6,582주 늘려 지분 0.86%",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725834"
+  },
+  {
+   "time": "12/28 18:35",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "코퍼스코리아 상장적격성 실질심사 대상 결정…거래정지 상폐 여부 결정일까지로 변경",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725832"
+  },
+  {
+   "time": "12/28 18:32",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "경동인베스트, 보유 자사주 18만4,671주 전량 소각 결정…장부가 102억원",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725829"
+  },
+  {
+   "time": "12/28 17:41",
+   "reg": "KR",
+   "cat": "정책",
+   "title": "금융위, 안창국 전 상임위원 금감원 수석부원장 임명…노조 출근 저지 반발",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612281741356536"
+  },
+  {
+   "time": "12/28 17:31",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "아센디오, 글로벌 뷰티 유통사와 5.2억원 공급계약…매출 대비 8.78%",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503200"
+  },
+  {
+   "time": "12/28 17:16",
+   "reg": "US",
+   "cat": "지정학",
+   "title": "미국, 쿠바 아바나항 군사시설·해군 조선소 정밀타격…트럼프 \"보복하면 더 강력한 공격\"",
+   "s": "AP(ABC News 전재)",
+   "u": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917"
+  },
+  {
+   "time": "12/28 17:00",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "범한퓨얼셀 200억 CB 만기 전 취득·소각, 영우디에스피 자사주 전량 소각…디케이락 49억 계약 해지",
+   "s": "세이프머니",
+   "u": "https://safemoney.co.kr/news/articleView.html?idxno=31938"
+  },
+  {
+   "time": "12/28 16:33",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "CSA 코스믹, 150억원 제3자배정 유상증자 납입일 내년 3월 30일로 연기",
+   "s": "파이낸스투데이",
+   "u": "https://www.fntoday.co.kr/news/articleView.html?idxno=412115"
+  },
+  {
+   "time": "12/28 16:05",
+   "reg": "KR",
+   "cat": "공시",
+   "title": "기가비스, 日 반도체 기판사와 68억5,572만원 장비 공급계약…매출 대비 13.07%",
+   "s": "핀포인트뉴스",
+   "u": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518419"
+  },
+  {
+   "time": "12/28 14:19",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스피 14시8분 1.68% 내린 5,158.36…기관 1조133억 순매수, 코스닥도 0.21%↓ 735.71",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612281413251577"
+  },
+  {
+   "time": "12/28 13:11",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스피 12시43분 1.06%↓ 5,190.85…기관 6,120억 사고 개인 5,548억 팔아, 코스닥 0.61%↑",
+   "s": "아시아경제",
+   "u": "https://view.asiae.co.kr/article/2026122813113886231"
+  },
+  {
+   "time": "12/28 13:05",
+   "reg": "KR",
+   "cat": "반도체",
+   "title": "SK하이닉스, HBM4E 8단 양산 발표 뒤 첫 거래일 12시20분 2.89%↓…삼성전자 1.47%↓",
+   "s": "스탠딩아웃",
+   "u": "https://www.standingout.kr/news/articleView.html?idxno=2283"
+  },
+  {
+   "time": "12/28 11:34",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "외국인 900억 순매수서 '팔자' 전환에 코스피 1.2%↓…셀트리온 5%↑ 등 바이오로 코스닥 반등",
+   "s": "뉴스1",
+   "u": "https://www.news1.kr/finance/market-exr/6400156"
+  },
+  {
+   "time": "12/28 11:22",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스피 11시 1.06%↓ 5,190.59·코스닥 0.71%↑ 742.43…기관 1,870억 순매수, 외국인 458억 매도",
+   "s": "전남일보",
+   "u": "https://www.jnilbo.com/news/articleView.html?idxno=90000099531"
+  },
+  {
+   "time": "12/28 10:31",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "코스피 10시19분 0.82%↓ 5,203.47로 낙폭 축소…기관 1,596억 순매수, 셀트리온 4.48%↑",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261228000381"
+  },
+  {
+   "time": "12/28 10:29",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "코스피 9시52분 0.95%↓ 5,196.44…기관 773억·외국인 323억 순매수, 개인 1,150억 매도",
+   "s": "비즈니스포스트",
+   "u": "https://www.businesspost.co.kr/BP?command=article_view&num=455385"
+  },
+  {
+   "time": "12/28 10:21",
+   "reg": "KR",
+   "cat": "특징주",
+   "title": "희토류주 급등…유니온머티리얼 개장 직후 상한가, 유니온 21.67%·LS에코에너지 14.44%↑",
+   "s": "헤럴드경제",
+   "u": "https://biz.heraldcorp.com/article/10981404"
+  },
+  {
+   "time": "12/28 10:21",
+   "reg": "KR",
+   "cat": "리포트",
+   "title": "한화투자증권, 현대차 4Q 영업이익 1.4조원(5.4%↓) 전망…주가 10시19분 5.05%↓",
+   "s": "전국매일신문",
+   "u": "https://jeonmae.co.kr/news/articleView.html?idxno=1326480"
+  },
+  {
+   "time": "12/28 10:10",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "트럼프 '거부권 안 쓴다'에 칩 법안 자동 발효 가능성…코스피 9시40분 0.80%↓, 현대차 5.21%↓",
+   "s": "세계일보",
+   "u": "https://www.segye.com/newsView/20261228504246"
+  },
+  {
+   "time": "12/28 10:08",
+   "reg": "KR",
+   "cat": "특징주",
+   "title": "셀트리온 혈액암 치료제 트룩시마 日 품목허가…카카오모빌리티 서울 자율주행 사업자 재선정",
+   "s": "더페어",
+   "u": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99037"
+  },
+  {
+   "time": "12/28 10:06",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스닥 0.47% 오른 740.69로 상승 전환, 코스피 0.91%↓ 5,198.61…외국인 양 시장 순매수(9시48분)",
+   "s": "아시아경제",
+   "u": "https://view.asiae.co.kr/article/2026122810060977574"
+  },
+  {
+   "time": "12/28 10:00",
+   "reg": "KR",
+   "cat": "특징주",
+   "title": "5거래일 23% 급등한 현대차 6.13%↓…기아 2.42%·현대오토에버 3.30% 등 그룹주 동반 약세",
+   "s": "SBS Biz(서플 전재)",
+   "u": "https://supple.kr/news/cmy6klwsm5u7tz2y9v01r4821"
+  },
+  {
+   "time": "12/28 09:51",
+   "reg": "KR",
+   "cat": "특징주",
+   "title": "코스닥 상승 전환 속 삼천당제약 9.27%·로보티즈 7.72%↑, 심텍 2.77%↓(9시47분)",
+   "s": "데일리안",
+   "u": "https://www.dailian.co.kr/news/view/1732514/%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4-%EB%8F%99%EB%B0%98-%EC%95%BD%EC%84%B8%EC%BD%94%EC%8A%A4%ED%94%BC-5200%EC%84%A0%EC%84%9C-2026"
+  },
+  {
+   "time": "12/28 09:34",
+   "reg": "KR",
+   "cat": "수급",
+   "title": "개장 직후(9시5분) 외국인 2,053억·기관 1,484억 코스피 순매도…원/달러 9시 1,334.8원",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261228000167"
+  },
+  {
+   "time": "12/28 09:26",
+   "reg": "KR",
+   "cat": "배당",
+   "title": "오늘 배당 막차·29일 배당락…대신증권 \"삼성전자 배당성향 25%면 코스피 이론 배당락 1.15%\"",
+   "s": "시사저널e",
+   "u": "https://www.sisajournal-e.com/news/articleView.html?idxno=426038"
+  },
+  {
+   "time": "12/28 09:25",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스피 9시15분 1.11% 내린 5,188.23…현대차 4.59%·SK하이닉스 1.61% 하락",
+   "s": "글로벌이코노믹",
+   "u": "https://www.g-enews.com/article/Economy/2026/12/202612280920594514923c501012_1"
+  },
+  {
+   "time": "12/28 09:01",
+   "reg": "KR",
+   "cat": "증시",
+   "title": "코스피 73.23포인트(1.40%) 내린 5,173.20으로 출발…폐장 사흘 앞두고 하락 개장",
+   "s": "이투데이",
+   "u": "https://www.etoday.co.kr/news/view/2665627"
+  },
+  {
+   "time": "12/28 08:09",
+   "reg": "KR",
+   "cat": "전망",
+   "title": "키움증권, 3거래일 남은 이번 주 코스피 5,050~5,450 제시…배당 매수 vs 대주주 매도 공방",
+   "s": "아시아경제",
+   "u": "https://view.asiae.co.kr/article/2026122808052472331"
+  },
+  {
+   "time": "12/28 08:00",
+   "reg": "KR",
+   "cat": "환율",
+   "title": "우리은행, 오늘 원/달러 1,330~1,342원 예상…이번 주 외국인 배당 역송금 약 53억달러",
+   "s": "이투데이(서플 전재)",
+   "u": "https://supple.kr/news/cmy6gb6ih2jstz2y9t4zj630c"
+  },
+  {
+   "time": "12/28 07:38",
+   "reg": "US",
+   "cat": "증시",
+   "title": "美증시 올해 마지막 주 4거래일…앤트로픽, 2% 넘게 올라 상장 후 최고 종가",
+   "s": "SBS",
+   "u": "https://news.sbs.co.kr/english/article.do?news_id=N1008911791"
+  },
+  {
+   "time": "12/28 06:00",
+   "reg": "KR",
+   "cat": "일정",
+   "title": "오늘 대주주 양도세 매도 기준일·BOJ 의견요약 공개…12월 1~20일 수출 83.5%↑(반도체 237.3%↑)",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261224000799"
+  }
+ ],
+ "kr": [
+  {
+   "cat": "증시",
+   "time": "12/28 15:59",
+   "title": "코스피 2.05% 내린 5,139.09로 마감…반도체·자동차 대형주가 끌어내려",
+   "body": "코스피는 1.40% 내린 5,173.20으로 출발해 장중 5,125.49까지 밀렸고, 거래대금은 12조7,623억원이었다. 결산배당 마지막 매수일과 대주주 양도세 회피용 최종 매도일이 겹쳐 절세 매물이 나왔다는 분석이 붙었다. 대신증권은 29일 배당락 뒤 기관의 배당차익거래 청산 매물이 나올 수 있다며 연말 수급 변동성을 짚었다.",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261228000911"
+    },
+    {
+     "s": "디지털데일리",
+     "u": "https://www.ddaily.co.kr/page/view/2026122815544370353"
+    }
+   ]
+  },
+  {
+   "cat": "수급",
+   "time": "12/28 16:13",
+   "title": "개인 2조1,792억원 순매도…외국인·기관 동반 순매수에도 역부족",
+   "body": "유가증권시장에서 외국인은 5,503억원을 사며 2거래일 만에 매수 우위로 돌아섰고 기관도 1조7,013억원을 순매수했지만 개인 매도를 받아내지 못했다. 코스닥에서는 외국인 1,887억원·기관 1,742억원 순매수, 개인 3,497억원 순매도였다. 프로그램 매매는 비차익거래 5,429억원 매수 우위였다.",
+   "links": [
+    {
+     "s": "디지털타임스",
+     "u": "https://www.dt.co.kr/article/12102748"
+    },
+    {
+     "s": "글로벌이코노믹",
+     "u": "https://www.g-enews.com/article/Economy/2026/12/202612281548455785923c501012_1"
+    }
+   ]
+  },
+  {
+   "cat": "반도체",
+   "time": "12/28 16:03",
+   "title": "삼성전자 2.72%·SK하이닉스 3.74% 하락…美 대중 칩 수출통제법 서명 없이 발효 가능성",
+   "body": "트럼프 대통령이 27일(현지시간) 대중국 반도체 수출통제 강화법에 서명하지 않되 거부권도 쓰지 않겠다고 밝혀, 법이 대통령 서명 없이 발효될 가능성이 커졌다. 법안에는 반도체 수출에 대한 의회 감독 강화, 첨단 칩 밀반출 방지, 동맹국의 대중 반도체 장비 수출통제 강화가 담겼다. 삼성전자는 17만8,700원, SK하이닉스는 113만4,000원에 마감했다.",
+   "links": [
+    {
+     "s": "디지털데일리",
+     "u": "https://www.ddaily.co.kr/page/view/2026122815544370353"
+    },
+    {
+     "s": "디지털타임스",
+     "u": "https://www.dt.co.kr/article/12102748"
+    }
+   ]
+  },
+  {
+   "cat": "특징주",
+   "time": "12/28 11:07",
+   "title": "현대차 4.75% 하락 마감…한화투자증권, 4분기 영업익 시장 기대 40.9% 하회 추정",
+   "body": "한화투자증권은 현대차 4분기 매출 44조5,890억원, 영업이익 1조4,460억원을 추정해 시장 전망치를 각각 8.0%, 40.9% 밑돌 것으로 봤다. 원자재 가격 상승과 원화 강세, 글로벌 자동차 수요 둔화를 이유로 들었고 투자의견 매수와 목표주가 49만원은 유지했다. 현대차는 이날 4.75% 내린 채 장을 마쳤다.",
+   "links": [
+    {
+     "s": "현대경제신문",
+     "u": "https://www.finomy.com/news/articleView.html?idxno=271155"
+    },
+    {
+     "s": "라이센스뉴스",
+     "u": "https://www.lcnews.co.kr/news/articleView.html?idxno=213729"
+    }
+   ]
+  },
+  {
+   "cat": "업종",
+   "time": "12/28 15:34",
+   "title": "지수 약세 속 바이오 강세…셀트리온 4.72%·삼성바이오로직스 2.66% 상승",
+   "body": "WICS 대분류 가운데 건강관리가 3.31% 올라 오름폭이 가장 컸다. 메디파나뉴스 집계로 제약·바이오·기기 212개사 중 19곳이 5% 넘게 올랐고 소마젠(29.78%)·마크로젠(27.95%)·드림씨아이에스(26.19%)가 상위였다. 5% 넘게 내린 곳은 인벤티지랩·퓨쳐켐 2곳이었다.",
+   "links": [
+    {
+     "s": "메디파나뉴스",
+     "u": "https://www.medipana.com/news/articleView.html?idxno=425254"
+    },
+    {
+     "s": "라이센스뉴스",
+     "u": "https://www.lcnews.co.kr/news/articleView.html?idxno=213729"
+    }
+   ]
+  },
+  {
+   "cat": "증시",
+   "time": "12/28 16:14",
+   "title": "코스닥 0.06% 오른 737.70…안랩 14.53%·로보티즈 7.91% 강세",
+   "body": "코스닥은 730.41로 출발한 뒤 보합권을 오가다 강보합으로 마쳤다. 이달 수익률은 코스닥 0.16% 상승, 코스피 1.57% 하락으로 코스닥이 앞섰지만, 이날 상승 603개·하락 1,061개로 내린 종목이 많았고 거래대금 6조5,947억원은 전주 일평균(7조9,528억원)에 못 미쳤다. 주성엔지니어링(-4.01%)과 알테오젠(-1.36%)은 내렸다.",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665969"
+    },
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261228000911"
+    }
+   ]
+  },
+  {
+   "cat": "특징주",
+   "time": "12/28 16:23",
+   "title": "희토류 대체재 유니온머티리얼 상한가…中 보복 가능성에 반사이익 기대",
+   "body": "미국의 대중 반도체 수출통제 강화에 중국이 희토류 수출을 제한할 수 있다는 우려가 커지며, 희토류 자석 대체재인 페라이트 마그네트를 만드는 유니온머티리얼이 29.92% 오른 4,625원에 마감했다. 코스닥에서는 키페어와 AI 플랫폼 업무협약을 맺은 제논(29.98%)과 3분기 흑자 전환한 바이오톡스텍(29.91%)이 상한가였다. 하한가 종목은 없었다.",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665974"
+    }
+   ]
+  },
+  {
+   "cat": "환율",
+   "time": "12/28 16:07",
+   "title": "원/달러 1.7원 오른 1,335.8원 마감…배당 송금 수요에 오르고 네고에 눌려",
+   "body": "주간 거래 종가는 전 거래일(1,334.1원)보다 1.7원 높은 1,335.8원이었고 장중 1,339원까지 올랐다. 달러 강세와 수입업체 결제, 29일 지급되는 SK하이닉스 배당(외국인 몫 약 7조원 추산) 송금 수요가 환율을 밀어 올렸지만 수출업체 달러 매도가 상단을 막았다. 한은과 재정경제부는 국민연금과의 650억달러 외환스와프를 내년 말까지 1년 연장하기로 했다.",
+   "links": [
+    {
+     "s": "서울경제",
+     "u": "https://m.sedaily.com/article/20131705"
+    },
+    {
+     "s": "아시아경제",
+     "u": "https://view.asiae.co.kr/article/2026122815390000400"
+    }
+   ]
+  },
+  {
+   "cat": "리서치",
+   "time": "12/28 14:39",
+   "title": "iM증권, 삼성전자 목표주가 37만원→29만원 하향…투자의견 매수 유지",
+   "body": "iM증권은 삼성전자 2027년 영업이익 추정치를 629조9,450억원에서 582조9,680억원으로 7.5% 낮췄고 4분기 영업이익은 125조3,340억원으로 봤다. D램 평균판매가격이 2027년 40% 오른 뒤 2028년 13% 내린다고 가정했으며, 목표주가에는 2027년 예상 BPS에 PBR 1.9배를 적용했다.",
+   "links": [
+    {
+     "s": "더파워",
+     "u": "https://www.thepowernews.co.kr/view.php?ud=202612281438384684de3f0aa1be_7"
+    }
+   ]
+  },
+  {
+   "cat": "IPO",
+   "time": "12/28 16:18",
+   "title": "올해 새내기주 59곳 중 45곳 공모가 밑돌아…따따블 6곳도 6개월 뒤 평균 -39.9%",
+   "body": "올해 코스피·코스닥 신규상장 59개사(스팩 제외) 가운데 28일 종가가 공모가보다 낮은 곳은 45개(76.3%)였고, 30개(50.8%)는 상장 첫날 종가를 한 번도 넘지 못했다. 상장 6개월이 지난 15개사의 공모가 대비 수익률은 첫날 170.2%에서 6개월 뒤 -44.2%로 내려왔다.",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665910"
+    }
+   ]
+  },
+  {
+   "cat": "공시",
+   "time": "12/28 15:38",
+   "title": "현대로템, 해병대용 K2 전차 4차 양산 3,729억원 계약…SNT에너지·브이엠도 수주",
+   "body": "현대로템은 방위사업청과 해병대용 K2 전차 4차 양산 계약(3,729억원)을 맺었다고 공시했다. SNT에너지는 현대엔지니어링과 1,173억원 규모 LNG 복합발전설비 공급계약을, IPARK현대산업개발은 1,008억원 규모 강변강서아파트 공공재건축 시공사 선정을 알렸다. 코스닥의 브이엠은 SK하이닉스와 454억원 규모 반도체 제조장비 공급계약을 맺었다.",
+   "links": [
+    {
+     "s": "서울경제",
+     "u": "https://m.sedaily.com/article/20131691"
+    }
+   ]
+  }
+ ],
+ "kr_more": [
+  {
+   "time": "12/28 15:35",
+   "title": "현대차증권, 내년 말 코스피 목표 9,000→7,500 하향…상반기 6,000선 회복 전망",
+   "s": "파이낸셜뉴스",
+   "u": "https://www.fnnews.com/news/202612281529378128"
+  },
+  {
+   "time": "12/28",
+   "title": "모닝 리포트, 내년 코스피 목표치 7,000 제시…1월 CES 기술 모멘텀 주목",
+   "s": "뉴스핌",
+   "u": "https://www.newspim.com/news/view/20261228000090"
+  },
+  {
+   "time": "12/28 12:02",
+   "title": "DL 자회사 디엘이앤씨, 인덕원~동탄 복선전철 5공구 2,017억원 계약 공시",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503078"
+  },
+  {
+   "time": "12/28 13:31",
+   "title": "일성건설, 충청권 광역철도 노반공사 259억원 계약…매출 대비 5.72%",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503099"
+  },
+  {
+   "time": "12/28 10:31",
+   "title": "디아이, 삼성 중국 반도체 법인에 검사장비 210억원 공급계약",
+   "s": "스페셜타임스",
+   "u": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503044"
+  },
+  {
+   "time": "12/28 15:11",
+   "title": "한국정보인증, 완전자회사 아이앤텍 흡수합병 결정…합병기일 내년 3월 5일",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725727"
+  },
+  {
+   "time": "12/28 11:32",
+   "title": "주성코퍼레이션, 컨버즈네트웍스 흡수합병 28일 종료",
+   "s": "디지털투데이",
+   "u": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=725637"
+  },
+  {
+   "time": "12/28 11:16",
+   "title": "디오, 자기주식 63만5,000주 약 92억원어치 소각 결정",
+   "s": "파이낸스투데이",
+   "u": "https://www.fntoday.co.kr/news/articleView.html?idxno=411892"
+  },
+  {
+   "time": "12/28 07:55",
+   "title": "연말 증시 마지막 수급 시험대…삼성·SK 中공장 장비 반입 연간 허가 31일 만료",
+   "s": "이코노믹리뷰",
+   "u": "https://www.econovill.com/news/articleView.html?idxno=762370"
+  },
+  {
+   "time": "12/28",
+   "title": "국고채 금리 오전 대체로 상승…3년물 장중 연 3.464%",
+   "s": "네이트 뉴스",
+   "u": "https://m.news.nate.com/view/20261228n12446"
+  }
+ ],
+ "cal": [
+  {
+   "when": "12/28",
+   "c": "KR",
+   "what": "주식 양도세 대주주 판정 사실상 마지막 거래일",
+   "note": "과세 기준 종목당 50억원 유지(이투데이)",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665252"
+    }
+   ]
+  },
+  {
+   "when": "12/28",
+   "c": "UK",
+   "what": "영국 증시 휴장",
+   "note": "",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665252"
+    }
+   ]
+  },
+  {
+   "when": "12/28",
+   "c": "US",
+   "what": "미 국채 2년물(690억달러)·5년물(700억달러) 입찰, 29일 7년물(440억달러)",
+   "note": "주간 입찰 합계 1,830억달러(Kalkine)",
+   "links": [
+    {
+     "s": "Kalkine",
+     "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    }
+   ]
+  },
+  {
+   "when": "12/28 22:30",
+   "c": "US",
+   "what": "미국 상품수지 예비치·도매재고, 댈러스 연은 제조업지수(29일 00:30)",
+   "note": "",
+   "links": [
+    {
+     "s": "Kalkine",
+     "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+     "s": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-nothing-but-the-fomc-minutes-202612241458"
+    }
+   ]
+  },
+  {
+   "when": "12/29",
+   "c": "KR",
+   "what": "연말 배당락일",
+   "note": "연말 배당을 받으려면 28일까지 매수(MTN)",
+   "links": [
+    {
+     "s": "MTN",
+     "u": "https://news.mtn.co.kr/article/2026121710063167746"
+    }
+   ]
+  },
+  {
+   "when": "12/29 16:00",
+   "c": "KR",
+   "what": "한국은행 12월 10일 금통위(비통방) 의사록 공개",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261224001029"
+    }
+   ]
+  },
+  {
+   "when": "12/29 18:00",
+   "c": "KR",
+   "what": "한국은행 12월 기업경기조사(BSI)·경제심리지수(ESI)",
+   "links": [
+    {
+     "s": "뉴스핌",
+     "u": "https://www.newspim.com/news/view/20261224001029"
+    }
+   ]
+  },
+  {
+   "when": "12/30",
+   "c": "KR",
+   "what": "2026년 증시 폐장(마지막 거래일)",
+   "note": "18시 시작 야간 파생상품 거래는 정상 운영, 새해 첫 거래는 2027년 1월 4일 10시 개장(MTN·SBS Biz)",
+   "links": [
+    {
+     "s": "MTN",
+     "u": "https://news.mtn.co.kr/article/2026121710063167746"
+    },
+    {
+     "s": "SBS Biz",
+     "u": "https://biz.sbs.co.kr/amp/article/20000353397"
+    }
+   ]
+  },
+  {
+   "when": "12/30",
+   "c": "KR",
+   "what": "한국 11월 산업활동동향·경기순환기 기준순환일 결정, D램·낸드 계약가격 공개",
+   "note": "산업생산 컨센서스 전월비 +2.2%(전월 −3.6%, EBN)",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665252"
+    },
+    {
+     "s": "EBN",
+     "u": "https://ebn.co.kr/news/articleView.html?idxno=1735179"
+    },
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665448"
+    }
+   ]
+  },
+  {
+   "when": "12/31",
+   "c": "KR",
+   "what": "연말 휴장(한국거래소·NXT, 야간 파생상품 포함)",
+   "note": "결제일에서도 제외(MTN)",
+   "links": [
+    {
+     "s": "MTN",
+     "u": "https://news.mtn.co.kr/article/2026121710063167746"
+    }
+   ]
+  },
+  {
+   "when": "12/31",
+   "c": "KR",
+   "what": "한국 12월 소비자물가",
+   "note": "전망 전년비 2.7%(전월 2.8%, EBN)",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665252"
+    },
+    {
+     "s": "EBN",
+     "u": "https://ebn.co.kr/news/articleView.html?idxno=1735179"
+    }
+   ]
+  },
+  {
+   "when": "12/31",
+   "c": "글로벌",
+   "what": "일본·독일 증시 휴장, 미국 채권시장·홍콩 증시 조기 폐장",
+   "note": "",
+   "links": [
+    {
+     "s": "이투데이",
+     "u": "https://www.etoday.co.kr/news/view/2665252"
+    }
+   ]
+  },
+  {
+   "when": "12/31 04:00",
+   "c": "US",
+   "what": "FOMC 의사록 공개",
+   "note": "미국 현지 30일 오후 2시. FXStreet는 다음 주 핵심 일정으로 꼽음",
+   "links": [
+    {
+     "s": "FXStreet",
+     "u": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-nothing-but-the-fomc-minutes-202612241458"
+    }
+   ]
+  },
+  {
+   "when": "12/31 10:30",
+   "c": "CN",
+   "what": "중국 12월 제조업·비제조업 PMI",
+   "note": "",
+   "links": [
+    {
+     "s": "LiteFinance",
+     "u": "https://litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027"
+    }
+   ]
+  },
+  {
+   "when": "01/01",
+   "c": "글로벌",
+   "what": "신정 휴장(미국·한국 등)",
+   "note": "한국 새해 첫 거래는 1월 4일 10시 개장(MTN)",
+   "links": [
+    {
+     "s": "Kalkine",
+     "u": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+     "s": "MTN",
+     "u": "https://news.mtn.co.kr/article/2026121710063167746"
+    }
+   ]
+  },
+  {
+   "when": "01/01",
+   "c": "KR",
+   "what": "한국 12월 수출입동향",
+   "note": "수출 증가율 컨센서스 전년비 89.0%, 무역흑자 528억달러 예상(전월 486억5,000만달러, EBN)",
+   "links": [
+    {
+     "s": "EBN",
+     "u": "https://ebn.co.kr/news/articleView.html?idxno=1735179"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "25일 성탄절 휴장과 26~27일 주말로 미국·유럽 기준 세션은 24일 그대로다. 28일 영국은 휴장한다(이투데이).",
+  "S&P500·나스닥·다우·VIX는 FMP 일봉 24일 행이다. 유로스톡스50은 FMP 일봉에 24일 행이 없고 index-quote 등락률(+1.36%)은 22일 종가 기준이라, 23일 일봉(6,241.5) 대비 +0.25%를 넣었다. STOXX600(로이터)·DAX(24일 휴장, 23일 종가)·FTSE100(FMP 10,938.00 +0.28%와 0.08%p 차이로 Share Talk 기사 값)은 지난 판 값 그대로다.",
+  "원/달러: 성탄 휴장과 주말로 오늘 새벽 2시 야간 종가가 없어 24일 주간 종가 칸을 그대로 뒀다. 코스피200 야간선물도 같은 이유로 칸을 넣지 않았다(검색 시도 없음 — 주말이라 야간 거래가 없다).",
+  "금·브렌트는 FMP quote(한국시간 25일 03:44·04:00) 값으로 바꿨다. 일봉 기준으로는 금 +0.78%(3,646.7), 브렌트 −0.31%였다.",
+  "FMP 실적 캘린더(12/28~12/30)가 비어 있다. 일정은 지난 판 16건을 유지하고 30일 경기순환기 기준순환일 결정(이투데이)을 더했다.",
+  "분량 부족: 미국 요약 6건(2건 모자람)·헤드라인 0건(10건 모자람), 유럽 요약 1건(3건 모자람)·헤드라인 0건(5건 모자람). 성탄 연휴 뒤 주말이라 36시간 안(26일 18:30 이후)에 게시된 기사가 적었다. 지난 판 미국 요약 중 26일 18:30 이전 게시 3건과 유럽 1건은 뺐다.",
+  "개장 전 체크 5건은 모두 지난 판 항목(24일 장 마감 이후 게시)이다. 지난 판 실시간 업데이트와 겹치는 2건(마지막 거래 주간 일정, 12월 수출 컨센서스)은 뺐다. 오늘 아침 리포트·공시 기사는 작업 시각까지 검색에 잡히지 않았다.",
+  "새벽 해외 업데이트: 바탕 판 실시간 업데이트에 28일 해외 항목이 없어 옮긴 것은 0건이다.",
+  "목표가 변동: 리서치 리포트 데이터(25일 18:05 갱신 이후 새 회차 없음)에 25일 발간 기업 리포트가 없고 24일분이 5건 미만이라 23·24일분 8건(상향 3·하향 5)이다.",
+  "검색 40회.",
+  "한국 마감: 원/달러는 서울경제·라이센스뉴스 기준 전 거래일(24일) 주간 종가가 1,334.1원으로, 지난 판 칸 값(1,335.4원)과 1.3원 다르다. 오늘 칸은 기사 값(1,335.8원, +1.7원) 그대로 넣었다.",
+  "한국 마감: 코스피 투자자별 순매수는 매체마다 집계 시점이 달라(개인 순매도 2조1,698억~2조2,036억원) 디지털타임스 값을 썼다.",
+  "한국 마감: 국고채 금리 오늘 마감값 기사는 찾지 못해(오전 장중 기사만 확인) 채권 요약 항목은 넣지 않았다. 헤드라인 중 국고채 항목은 원 매체를 확인하지 못해 네이트 링크다.",
+  "한국 마감 갱신: 검색 25회, 요약 11건·헤드라인 10건."
+ ],
+ "state": {
+  "gen": "2026-12-28 17:12",
+  "checks": [],
+  "rates_asof": "2026-12-24",
+  "rates": [
+   {
+    "name": "기준금리",
+    "v": 3.25,
+    "d": 2,
+    "unit": "%",
+    "chg": 0.0,
+    "cu": "bp",
+    "t": "12/24",
+    "src": "ECOS(한국은행)"
+   },
+   {
+    "name": "국고 3년",
+    "v": 3.456,
+    "d": 3,
+    "unit": "%",
+    "chg": -0.7,
+    "cu": "bp",
+    "t": "12/24",
+    "src": "ECOS(한국은행)"
+   },
+   {
+    "name": "국고 10년",
+    "v": 3.642,
+    "d": 3,
+    "unit": "%",
+    "chg": -1.8,
+    "cu": "bp",
+    "t": "12/24",
+    "src": "ECOS(한국은행)"
+   }
+  ],
+  "head": "금리·스프레드 12/24 ECOS 기준 · 해외 12/24 마감",
+  "lines": [
+   {
+    "tag": "금리",
+    "text": "국고 3년 3.456%, 10년 3.642%(1주 변화 −5.4bp, −0.3bp). 기준금리 3.25%."
+   },
+   {
+    "tag": "기대",
+    "text": "국고 1년 − 기준금리 40.2bp. 2010년 이후 인상 직전 20영업일 평균 62.5bp, 평시 12.7bp, 인하 직전 −17.5bp와 비교하면 평시와 인상 직전 평균 사이다."
+   },
+   {
+    "tag": "커브",
+    "text": "국고 3-10년 +18.6bp, 최근 3년 분위 36%, 1개월 +0.7bp. 10-30년 +21.1bp, 분위 94%(위쪽 끝)."
+   },
+   {
+    "tag": "크레딧",
+    "text": "회사채 AA− 3년 스프레드 68.7bp, 최근 3년 분위 86%(1년 범위 46.2~72.3bp). CP91 − CD91 49bp, 최근 3년 분위 75%."
+   },
+   {
+    "tag": "해외",
+    "text": "S&P 500 +0.71%, 나스닥 +0.63%, VIX 14.8(−5.5%), 미 국채 10년 5.04%(+1bp) — 주가 상승·VIX 하락(위험선호 쪽). (12/24 마감)"
+   },
+   {
+    "tag": "국내",
+    "text": "코스피 5,139.09(−2.05%, 12/28 마감), 원/달러 1,335.8원(+1.7원, 12/28 15:30)."
+   }
+  ],
+  "dropped": [],
+  "v": "state-3"
+ }
+}

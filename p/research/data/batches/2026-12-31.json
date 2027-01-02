@@ -1,0 +1,104 @@
+{
+ "collected": "2026-12-31T14:06:00+09:00",
+ "items": [
+  {
+   "d": "2026-12-31",
+   "c": "시황",
+   "b": "교보증권",
+   "sec": "투자전략",
+   "t": "202701 KYOBO Macro Calendar",
+   "a": "백윤민, 위재현",
+   "n": "2027년 1월 코스피·코스닥·국고채 관련 주요 일정을 정리한 월간 매크로 캘린더",
+   "u": "https://m.iprovest.com/weblogic/RSDownloadServlet?filePath=/research/report/invtstg/20261231/%5B271월%20캘린더_최종_01%5D백윤민_1447_정기자료%28Monthly%29_시장.pdf",
+   "ut": "pdf"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "산업",
+   "b": "유안타증권",
+   "sec": "사이버보안",
+   "t": "사이버 보안 종합대책",
+   "a": "권명준, 조계철",
+   "n": "정부의 사이버 보안·개인정보보호 종합대책을 다룬 이슈·테마 자료(제목은 목록 표기 앞부분)",
+   "u": "https://www.myasset.com/myasset/research/rs_list/rs_list.cmd?cd006=&cd007=&cd008=&m_menuId=ind",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "시황",
+   "b": "유안타증권",
+   "sec": "월간 추천",
+   "t": "2027년도 1월 리서치 Top-Picks",
+   "n": "1월 추천 섹터로 반도체를 첫머리에 둔 월간 Top-Picks(제목은 목록 표기 앞부분)",
+   "u": "https://www.myasset.com/myasset/research/rs_list/rs_list.cmd?cd006=&cd007=&cd008=&m_menuId=ind",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "기업",
+   "b": "KB증권",
+   "s": "파트론",
+   "k": "091700",
+   "sec": "전자부품",
+   "t": "",
+   "op": "중립",
+   "opc": "하향",
+   "tp": 4000,
+   "chg": "down",
+   "n": "스마트폰 수요 부진과 카메라 모듈 단가 압박을 들어 목표가 55.6% 낮추고 중립으로 하향(한국경제 증권가 콜 12/31)",
+   "u": "https://m.news.nate.com/view/20261231n03689",
+   "ut": "news"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "해외",
+   "b": "미래에셋증권",
+   "sec": "글로벌 마켓",
+   "t": "AI 잡음에 매파 연준..미국증시 사흘째 하락",
+   "n": "AI 관련 잡음과 연준의 매파 기조 속에 미국 증시가 사흘 연속 내린 흐름을 정리한 글로벌 마켓 브리핑(12월 31일자)",
+   "u": "https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1521",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "해외",
+   "b": "미래에셋증권",
+   "sec": "글로벌 마켓",
+   "t": "고금리·강달러..미국증시 이틀째 하락",
+   "n": "고금리·강달러 부담으로 미국 증시가 이틀째 하락한 흐름을 다룬 글로벌 마켓 브리핑(12월 30일자)",
+   "u": "https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1521",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-30",
+   "c": "경제",
+   "b": "미래에셋증권",
+   "sec": "경제 일정",
+   "t": "2027년 1월 주요 경제지표 및 일정",
+   "n": "2027년 1월에 나올 주요 경제지표 발표와 일정을 모은 월간 캘린더(제목 기준)",
+   "u": "https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1521",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-29",
+   "c": "시황",
+   "b": "미래에셋증권",
+   "sec": "마켓 이슈",
+   "t": "쿠바 공습의 목적",
+   "n": "쿠바 공습이 노린 목적과 시장 영향을 짚은 Market Issue 자료(제목 기준, 작성자는 목록에서 확인 안 됨)",
+   "u": "https://securities.miraeasset.com/bbs/board/message/list.do?categoryId=1521",
+   "ut": "board"
+  },
+  {
+   "d": "2026-12-31",
+   "c": "시황",
+   "b": "한화투자증권",
+   "sec": "실적 전망",
+   "t": "EPS LIVE",
+   "a": "안현국",
+   "n": "이익 전망이 높아진 업종으로 기계·로봇과 조선 등 산업재를 꼽은 이익 추정 점검 자료(뉴스핌 모닝 리포트 12/31)",
+   "u": "https://www.newspim.com/news/view/20261231000129",
+   "ut": "news"
+  }
+ ]
+}
